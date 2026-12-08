@@ -1,9 +1,12 @@
 // Farbschema, Größe, Farben und Seitenleiste vor dem ersten Zeichnen setzen (Standard: dunkel), damit nichts aufblitzt.
 // Im Browser läuft die Funktion sofort; in Node (Tests) wird sie exportiert und mit einem Fenster aufgerufen.
+/* node:coverage disable */
 (function (factory) {
   if (typeof module === 'object' && module.exports) module.exports = factory;
-  else factory(window);
-})(function boot(win) {
+  else factory(window); // nur im Browser
+})(
+  /* node:coverage enable */
+  function boot(win) {
   'use strict';
   let theme = 'dark', size = 'normal', cb = '0', sidebar = 'on';
   try {

@@ -3,10 +3,13 @@
 <script>
 // Farbschema, Größe, Farben und Seitenleiste vor dem ersten Zeichnen setzen (Standard: dunkel), damit nichts aufblitzt.
 // Im Browser läuft die Funktion sofort; in Node (Tests) wird sie exportiert und mit einem Fenster aufgerufen.
+/* node:coverage disable */
 (function (factory) {
   if (typeof module === 'object' && module.exports) module.exports = factory;
-  else factory(window);
-})(function boot(win) {
+  else factory(window); // nur im Browser
+})(
+  /* node:coverage enable */
+  function boot(win) {
   'use strict';
   let theme = 'dark', size = 'normal', cb = '0', sidebar = 'on';
   try {
@@ -1038,10 +1041,13 @@ kbd { font: 600 11px var(--font-ui); padding: 1px 5px; border: 1px solid var(--l
 <script>
 // Seitenlogik: Raster, Detail-Panel, Techs, Sprache und Einstellungen.
 // Im Browser läuft die Funktion sofort; in Node (Tests) wird sie exportiert und mit einem Fenster aufgerufen.
+/* node:coverage disable */
 (function (factory) {
   if (typeof module === 'object' && module.exports) module.exports = factory;
-  else factory(window);
-})(function start(win) {
+  else factory(window); // nur im Browser
+})(
+  /* node:coverage enable */
+  function start(win) {
   'use strict';
   const document = win.document;
   const readJson = (id, fallback) => {

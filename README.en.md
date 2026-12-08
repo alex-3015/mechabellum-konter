@@ -39,7 +39,9 @@ Open the page online or open `index.html` directly in your browser. The file is 
 | Path | Contents |
 |---|---|
 | `index.html` | Finished page, served via GitHub Pages (built, do not edit by hand) |
-| `src/template.html` | Template with layout, styles and logic |
+| `src/template.html` | HTML skeleton of the page |
+| `src/app.js`, `src/boot.js` | Page logic and settings applied before first paint (inserted at build time) |
+| `src/styles.css` | Styles (inserted at build time) |
 | `i18n/languages.json` | Supported languages (source language: German) |
 | `i18n/<language>.json` | All texts per language: UI, reasons, tags, notes, tech effects |
 | `i18n/glossary.json` | Game terms per language as a translation aid |
@@ -51,17 +53,21 @@ Open the page online or open `index.html` directly in your browser. The file is 
 | `icons/` | Unit images (112 px) |
 | `docs/logo.png`, `docs/logo-195.png` | Logo (390 and 195 px), e.g. as the Steam guide image |
 | `scripts/` | Build, language check, tech generation, image data, preview server, game file extraction |
+| `test/` | Tests (Node test runner, page in jsdom) |
+| `eslint.config.js`, `stylelint.config.cjs` | Linter rules for JavaScript and CSS |
 | `.github/workflows/check.yml` | Check on every pull request |
 
-## Building
+## Building and checking
 
-Only Node.js is required, no packages.
+Building only needs Node.js (22.22 or newer). For linters and tests, install the dev packages once:
 
 ```bash
-npm run all
+npm ci
+npm run all      # build the page
+npm run verify   # ESLint, Stylelint, language check, tests with coverage (at least 95%)
 ```
 
-Individually: `npm run check` (check languages), `npm run icons`, `npm run techs`, `npm run build`. `npm run dev` also builds with incomplete languages (for local work in progress only). `npm run serve` starts a preview at http://127.0.0.1:4317.
+Individually: `npm run lint` (ESLint), `npm run lint:css` (Stylelint), `npm test` (tests), `npm run test:coverage` (tests with coverage threshold), `npm run check` (check languages), `npm run icons`, `npm run techs`, `npm run build`. `npm run dev` also builds with incomplete languages (for local work in progress only). `npm run serve` starts a preview at http://127.0.0.1:4317.
 
 ## Updating after a patch
 

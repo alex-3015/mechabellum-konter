@@ -7,12 +7,17 @@
   "license": "MIT",
   "repository": "github:alex-3015/mechabellum-konter",
   "scripts": {
+    "lint": "eslint . --max-warnings 0",
+    "lint:css": "stylelint \"src/**/*.css\" --max-warnings 0",
     "check": "node scripts/check-i18n.js",
+    "test": "node --test \"test/*.test.js\"",
+    "test:coverage": "node --test --experimental-test-coverage --test-coverage-include=\"scripts/**/*.js\" --test-coverage-include=\"src/**/*.js\" --test-coverage-lines=95 --test-coverage-branches=95 --test-coverage-functions=95 \"test/*.test.js\"",
+    "verify": "npm run lint && npm run lint:css && npm run check && npm run test:coverage",
     "build": "node scripts/build.js",
     "techs": "node scripts/gentechs.js",
     "icons": "node scripts/icons.js",
     "all": "npm run icons && npm run techs && npm run build",
-    "dev": "node -e \"process.env.ALLOW_MISSING=1;require('./scripts/build.js')\"",
+    "dev": "node -e \"require('./scripts/build.js').main({ env: { ALLOW_MISSING: '1' } })\"",
     "serve": "node scripts/serve.js index.html",
     "extract:texts": "node scripts/extract/gametexts.js \"C:/Program Files (x86)/Steam/steamapps/common/Mechabellum/Mechabellum_Data/resources.assets\" data/gametexts.json"
   },
@@ -24,5 +29,8 @@
     "jsdom": "^31.0.1",
     "stylelint": "^18.2.0",
     "stylelint-config-standard": "^41.1.0"
+  },
+  "engines": {
+    "node": ">=22.22.2"
   }
 }

@@ -9,11 +9,12 @@ Danke fürs Mithelfen! Bitte beachte die Regeln in [CLAUDE.md](CLAUDE.md). Die w
 Vor dem Pull Request:
 
 ```bash
-npm run check
+npm ci
+npm run verify
 npm run all
 ```
 
-`npm run check` muss fehlerfrei durchlaufen, und die neu gebaute `index.html` gehört mit in den Pull Request. Änderungen an `main` laufen nur über Pull Requests, die der Repo-Inhaber prüft und mergt.
+`npm run verify` (ESLint, Stylelint, Sprachprüfung, Tests mit mindestens 95 % Abdeckung) muss fehlerfrei durchlaufen, neue Logik braucht Tests, und die neu gebaute `index.html` gehört mit in den Pull Request. Änderungen an `main` laufen nur über Pull Requests, die der Repo-Inhaber prüft und mergt.
 
 ## English
 
@@ -24,8 +25,9 @@ Thanks for helping! Please follow the rules in [CLAUDE.md](CLAUDE.md). The most 
 Before opening a pull request:
 
 ```bash
-npm run check
+npm ci
+npm run verify
 npm run all
 ```
 
-`npm run check` must pass without errors, and the rebuilt `index.html` belongs in the pull request. Changes to `main` only go through pull requests that the repository owner reviews and merges.
+`npm run verify` (ESLint, Stylelint, language check, tests with at least 95% coverage) must pass, new logic needs tests, and the rebuilt `index.html` belongs in the pull request. Changes to `main` only go through pull requests that the repository owner reviews and merges.

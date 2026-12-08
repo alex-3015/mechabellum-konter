@@ -1,9 +1,12 @@
 // Seitenlogik: Raster, Detail-Panel, Techs, Sprache und Einstellungen.
 // Im Browser läuft die Funktion sofort; in Node (Tests) wird sie exportiert und mit einem Fenster aufgerufen.
+/* node:coverage disable */
 (function (factory) {
   if (typeof module === 'object' && module.exports) module.exports = factory;
-  else factory(window);
-})(function start(win) {
+  else factory(window); // nur im Browser
+})(
+  /* node:coverage enable */
+  function start(win) {
   'use strict';
   const document = win.document;
   const readJson = (id, fallback) => {
