@@ -6,7 +6,7 @@
 
 A Mechabellum cheat sheet for your second monitor: click a unit (or hover over it) and instantly see what it counters and what counters it.
 
-Status: patch 2.0.0.4 (Oct 14, 2026), 34 units, 11 languages.
+Status: patch 2.1.0.3 (Dec 3, 2026), 34 units, 11 languages.
 
 **Online:** https://alex-3015.github.io/mechabellum-konter/
 

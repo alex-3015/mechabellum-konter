@@ -13,6 +13,7 @@ Diese Regeln gelten für alle Änderungen an diesem Repository, egal ob von Mens
 - Einheiten- und Tech-Namen werden nie ausgeschrieben, sondern als Platzhalter `{u:<einheiten-id>}` bzw. `{t:<ref>}` eingesetzt. Die Seite füllt sie mit dem offiziellen Namen aus dem Spiel (`data/gametexts.json`). Für einen neuen Tech-Namen im Text kommt ein Eintrag in `data/techrefs.json`.
 - Begriffe folgen dem Wortlaut des Spiels in der jeweiligen Sprache (`i18n/glossary.json`, `data/gametexts.json`). Spanisch gibt es zweimal (`es` Spanien, `es-419` Lateinamerika), weil das Spiel dort unterschiedliche Namen und Begriffe verwendet.
 - Platzhalter (`{name}`, `{n}`, `{u:…}`, `{t:…}` …) bleiben in jeder Übersetzung unverändert erhalten.
+- Die Seite beschreibt immer nur den Patch-Stand in der Kopfzeile. Texte enthalten keine Versionshistorie (kein „neu in 2.0“, „seit 2.1“, „Season 8“, „verstärkt in …“, keine Daten). Sie bleiben kurz, leicht verständlich und schnell lesbar, in allen Sprachen.
 - Eine neue Sprache braucht einen Eintrag in `i18n/languages.json`, eine vollständige Sprachdatei und eine passende Spalte in den Spieltexten.
 
 **Prüfung:** `npm run check` prüft Vollständigkeit, Platzhalter und Datenbezüge. Derselbe Check läuft in GitHub Actions bei jedem Pull Request und ist für `main` Pflicht. Fehlt ein Text in einer Sprache, schlägt der Check fehl.
