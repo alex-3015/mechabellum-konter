@@ -100,8 +100,9 @@
   let lang = detectLang();
   const nm = u => u.names[lang] || u.names.en || u.name;
   const alt = u => (lang === 'en' ? '' : (u.names.en || u.name));
-  const techName = ref => { const n = (DATA.techNames || {})[ref]; return n ? (n[lang] || n.en) : ref; };
-  const tn = tech => tech.names[lang] || tech.names.en;
+  // Namen aus dem Spiel: gewählte Sprache, sonst Englisch, sonst der interne Bezeichner (nie "undefined")
+  const techName = ref => { const n = (DATA.techNames || {})[ref]; return (n && (n[lang] || n.en)) || ref; };
+  const tn = tech => tech.names[lang] || tech.names.en || tech.key;
   const gameText = tech => String(tech.descs[lang] || tech.descs.en || '').replace(/\{\d+\}/g, '…');
   // Übersetzung: {u:id} = Einheitenname aus dem Spiel, {t:ref} = Tech-Name aus dem Spiel, {name} usw. = Werte
   function t(key, vars) {

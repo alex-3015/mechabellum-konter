@@ -18,7 +18,7 @@ function translator({ strings, source, lang, data }) {
   const nm = u => (u.names && (u.names[lang] || u.names.en)) || u.name;
   const techName = ref => {
     const n = (data.techNames || {})[ref];
-    return n ? (n[lang] || n.en) : ref;
+    return (n && (n[lang] || n.en)) || ref;
   };
   function t(key, vars) {
     let s = (strings[lang] && strings[lang][key]) ?? (strings[source] && strings[source][key]) ?? key;
