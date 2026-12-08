@@ -8,7 +8,7 @@ A Mechabellum cheat sheet for your second monitor: click a unit (or hover over i
 
 Status: patch 2.1.0.3 (Dec 3, 2026), 34 units, 11 languages.
 
-**Online:** https://alex-3015.github.io/mechabellum-konter/
+**Online:** https://mechabellum.byalexity.com/
 
 ## Usage
 
