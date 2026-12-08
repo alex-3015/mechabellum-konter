@@ -39,7 +39,9 @@ Die Seite online aufrufen oder `index.html` direkt im Browser öffnen. Die Datei
 | Pfad | Inhalt |
 |---|---|
 | `index.html` | Fertige Seite, wird über GitHub Pages ausgeliefert (wird gebaut, nicht direkt bearbeiten) |
-| `src/template.html` | Vorlage mit Layout, Styles und Logik |
+| `src/template.html` | HTML-Gerüst der Seite |
+| `src/app.js`, `src/boot.js` | Seitenlogik bzw. Einstellungen vor dem ersten Zeichnen (werden beim Bauen eingesetzt) |
+| `src/styles.css` | Styles (werden beim Bauen eingesetzt) |
 | `i18n/languages.json` | Die unterstützten Sprachen (Quellsprache: Deutsch) |
 | `i18n/<sprache>.json` | Alle Texte je Sprache: Oberfläche, Begründungen, Tags, Hinweise, Tech-Wirkungen |
 | `i18n/glossary.json` | Spielbegriffe je Sprache als Hilfe beim Übersetzen |
@@ -51,17 +53,21 @@ Die Seite online aufrufen oder `index.html` direkt im Browser öffnen. Die Datei
 | `icons/` | Einheitenbilder (112 px) |
 | `docs/logo.png`, `docs/logo-195.png` | Logo (390 bzw. 195 px), z. B. als Bild für den Steam-Guide |
 | `scripts/` | Build, Sprachprüfung, Tech-Erzeugung, Bild-Daten, Vorschau-Server, Auslesen der Spieldateien |
+| `test/` | Tests (Node-Testrunner, Seite in jsdom) |
+| `eslint.config.js`, `stylelint.config.cjs` | Linter-Regeln für JavaScript und CSS |
 | `.github/workflows/check.yml` | Prüfung bei jedem Pull Request |
 
-## Bauen
+## Bauen und prüfen
 
-Benötigt nur Node.js, keine Pakete.
+Bauen braucht nur Node.js (ab 22.22). Für Linter und Tests einmal die Entwicklungs-Pakete installieren:
 
 ```bash
-npm run all
+npm ci
+npm run all      # Seite bauen
+npm run verify   # ESLint, Stylelint, Sprachprüfung, Tests mit Abdeckung (mind. 95 %)
 ```
 
-Einzeln: `npm run check` (Sprachen prüfen), `npm run icons`, `npm run techs`, `npm run build`. `npm run dev` baut auch mit unvollständigen Sprachen (nur für lokale Zwischenstände). Mit `npm run serve` läuft eine Vorschau auf http://127.0.0.1:4317.
+Einzeln: `npm run lint` (ESLint), `npm run lint:css` (Stylelint), `npm test` (Tests), `npm run test:coverage` (Tests mit Abdeckungsschwelle), `npm run check` (Sprachen prüfen), `npm run icons`, `npm run techs`, `npm run build`. `npm run dev` baut auch mit unvollständigen Sprachen (nur für lokale Zwischenstände). Mit `npm run serve` läuft eine Vorschau auf http://127.0.0.1:4317.
 
 ## Nach einem Patch aktualisieren
 

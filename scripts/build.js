@@ -4,56 +4,87 @@
 // ALLOW_MISSING=1 node scripts/...  -> fehlende Sprachdateien erlaubt (lokaler Zwischenstand)
 const fs = require('fs');
 const path = require('path');
-const { check } = require('./check-i18n');
+const { check, unitNamesByEnglish } = require('./check-i18n');
 const ROOT = path.join(__dirname, '..');
-const R = (...p) => path.join(ROOT, ...p);
-const readJson = (...p) => JSON.parse(fs.readFileSync(R(...p), 'utf8'));
-
-// 1. Sprachen prüfen
-const res = check({ allowMissing: !!process.env.ALLOW_MISSING });
-res.warnings.forEach(w => console.log('Warnung:', w));
-if (res.errors.length) {
-  res.errors.forEach(e => console.log('FEHLER:', e));
-  console.log(`Build abgebrochen: ${res.errors.length} Fehler in den Sprachdateien.`);
-  process.exit(1);
-}
-
-// 2. Daten prüfen und anreichern (Namen aller Sprachen aus den Spieltexten)
-const data = readJson('data', 'units.json');
-const game = readJson('data', 'gametexts.json').texts;
-const techrefs = readJson('data', 'techrefs.json');
-const ids = new Set(data.units.map(u => u.id));
-const problems = [];
-const en2key = {};
-Object.entries(game).forEach(([k, v]) => {
-  if (/^MechData\/name_\d+$/.test(k)) { const n = +k.split('_').pop(); if ((n <= 50 || n === 2001 || n === 2002) && !en2key[v.en]) en2key[v.en] = k; }
-});
-data.units.forEach(u => {
-  ['strong', 'weak'].forEach(k => (u[k] || []).forEach(r => {
-    if (!ids.has(r.id)) problems.push(`${u.id}.${k} -> ${r.id} (unbekannt)`);
-    if (r.id === u.id) problems.push(`${u.id}.${k} -> sich selbst`);
-  }));
-  const s = new Set((u.strong || []).map(r => r.id));
-  (u.weak || []).forEach(r => { if (s.has(r.id)) problems.push(`${u.id}: ${r.id} in strong UND weak`); });
-  if (!u.stage) problems.push(`${u.id}: keine Ingame-Stufe (stage)`);
-  if (!en2key[u.name]) problems.push(`${u.id}: Name "${u.name}" nicht in den Spieltexten`);
-  else u.names = game[en2key[u.name]];
-});
-data.techNames = Object.fromEntries(Object.entries(techrefs).map(([ref, key]) => [ref, game[key]]));
-if (problems.length) { problems.forEach(p => console.log('FEHLER:', p)); process.exit(1); }
-
-// 3. Sprachdateien einbetten
-const strings = {};
-res.languages.forEach(({ code }) => { const f = R('i18n', code + '.json'); if (fs.existsSync(f)) strings[code] = readJson('i18n', code + '.json'); });
-const i18n = { languages: res.languages, strings };
 
 // "<" maskieren, damit kein "</script>" im eingebetteten JSON landet
 const safe = s => s.replace(/</g, '\\u003c');
-const html = fs.readFileSync(R('src', 'template.html'), 'utf8')
-  .replace('/*__UNIT_DATA__*/', () => safe(JSON.stringify(data)))
-  .replace('/*__ICON_DATA__*/', () => safe(fs.readFileSync(R('data', 'icons.json'), 'utf8')))
-  .replace('/*__TECH_DATA__*/', () => safe(fs.readFileSync(R('data', 'techs.page.json'), 'utf8')))
-  .replace('/*__I18N_DATA__*/', () => safe(JSON.stringify(i18n)));
-fs.writeFileSync(R('index.html'), html);
-console.log(`Einheiten: ${data.units.length} | Sprachen eingebettet: ${Object.keys(strings).join(', ')} | Größe: ${Math.round(html.length / 1024)} KB`);
-console.log('geschrieben: index.html');
+
+// Setzt Code und Daten in die Vorlage ein (Funktionen als Ersatz, damit "$" im Inhalt nichts auslöst)
+function assemble(template, { boot, styles, app, data, icons, techs, i18n }) {
+  return template
+    .replace('/*__BOOT__*/', () => boot)
+    .replace('/*__STYLES__*/', () => styles)
+    .replace('/*__APP__*/', () => app)
+    .replace('/*__UNIT_DATA__*/', () => safe(JSON.stringify(data)))
+    .replace('/*__ICON_DATA__*/', () => safe(icons))
+    .replace('/*__TECH_DATA__*/', () => safe(techs))
+    .replace('/*__I18N_DATA__*/', () => safe(JSON.stringify(i18n)));
+}
+
+// Daten prüfen und mit den Namen aller Sprachen aus den Spieltexten anreichern
+function enrich(data, game, techrefs) {
+  const ids = new Set(data.units.map(u => u.id));
+  const en2key = {};
+  const byName = unitNamesByEnglish(game);
+  Object.entries(game).forEach(([k, v]) => { if (byName[v.en] === v && !en2key[v.en]) en2key[v.en] = k; });
+  const problems = [];
+  data.units.forEach(u => {
+    ['strong', 'weak'].forEach(k => (u[k] || []).forEach(r => {
+      if (!ids.has(r.id)) problems.push(`${u.id}.${k} -> ${r.id} (unbekannt)`);
+      if (r.id === u.id) problems.push(`${u.id}.${k} -> sich selbst`);
+    }));
+    const s = new Set((u.strong || []).map(r => r.id));
+    (u.weak || []).forEach(r => { if (s.has(r.id)) problems.push(`${u.id}: ${r.id} in strong UND weak`); });
+    if (!u.stage) problems.push(`${u.id}: keine Ingame-Stufe (stage)`);
+    if (en2key[u.name]) u.names = game[en2key[u.name]];
+    else problems.push(`${u.id}: Name "${u.name}" nicht in den Spieltexten`);
+  });
+  data.techNames = Object.fromEntries(Object.entries(techrefs).map(([ref, key]) => [ref, game[key]]));
+  return problems;
+}
+
+// Liefert die fertige Seite und alle Befunde, schreibt aber nichts
+function build({ root = ROOT, allowMissing = false } = {}) {
+  const R = (...p) => path.join(root, ...p);
+  const read = (...p) => fs.readFileSync(R(...p), 'utf8');
+  const readJson = (...p) => JSON.parse(read(...p));
+  const res = check({ allowMissing, root });
+  if (res.errors.length) return { ...res, problems: [], html: null };
+
+  const data = readJson('data', 'units.json');
+  const problems = enrich(data, readJson('data', 'gametexts.json').texts, readJson('data', 'techrefs.json'));
+  if (problems.length) return { ...res, problems, html: null };
+
+  const strings = {};
+  res.languages.forEach(({ code }) => { if (fs.existsSync(R('i18n', code + '.json'))) strings[code] = readJson('i18n', code + '.json'); });
+  const src = f => read('src', f).replace(/\n$/, '');
+  const html = assemble(read('src', 'template.html'), {
+    boot: src('boot.js'), styles: src('styles.css'), app: src('app.js'),
+    data, icons: read('data', 'icons.json'), techs: read('data', 'techs.page.json'),
+    i18n: { languages: res.languages, strings }
+  });
+  return { ...res, problems, html, data, strings };
+}
+
+function main({ env = process.env, root = ROOT, log = console.log, exit = process.exit } = {}) {
+  const r = build({ root, allowMissing: !!env.ALLOW_MISSING });
+  r.warnings.forEach(w => log('Warnung:', w));
+  if (r.errors.length) {
+    r.errors.forEach(e => log('FEHLER:', e));
+    log(`Build abgebrochen: ${r.errors.length} Fehler in den Sprachdateien.`);
+    return exit(1);
+  }
+  if (r.problems.length) {
+    r.problems.forEach(p => log('FEHLER:', p));
+    return exit(1);
+  }
+  fs.writeFileSync(path.join(root, 'index.html'), r.html);
+  log(`Einheiten: ${r.data.units.length} | Sprachen eingebettet: ${Object.keys(r.strings).join(', ')} | Größe: ${Math.round(r.html.length / 1024)} KB`);
+  log('geschrieben: index.html');
+  return exit(0);
+}
+
+/* node:coverage ignore next */
+if (require.main === module) main();
+module.exports = { assemble, enrich, build, main };

@@ -1,6 +1,8 @@
 # Prüft bei jedem Pull Request und Push auf main:
-# 1. alle Texte in allen Sprachen vorhanden (Regel aus CLAUDE.md)
-# 2. die committete index.html entspricht dem Quellstand
+# 1. ESLint und Stylelint ohne Befunde
+# 2. alle Texte in allen Sprachen vorhanden (Regel aus CLAUDE.md)
+# 3. Tests mit mindestens 95 % Abdeckung
+# 4. die committete index.html entspricht dem Quellstand
 name: Prüfung
 
 on:
@@ -19,8 +21,17 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
+      - name: Pakete installieren
+        run: npm ci
+      - name: ESLint
+        run: npm run lint
+      - name: Stylelint
+        run: npm run lint:css
       - name: Sprachen prüfen
         run: npm run check
+      - name: Tests mit Abdeckung
+        run: npm run test:coverage
       - name: Seite bauen
         run: npm run all
       - name: Gebaute Dateien sind aktuell
