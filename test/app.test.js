@@ -3,6 +3,7 @@ const assert = require('node:assert/strict');
 const { openPage, wait, baseParts } = require('./helpers');
 
 const DE = baseParts().strings.de;
+const SITE = require('../package.json').homepage;
 
 const rel = (p, id) => p.tile(id).dataset.rel;
 const panelText = p => p.$('#panel').textContent.replace(/\s+/g, ' ');
@@ -449,14 +450,14 @@ describe('Adresse, Canonical und Beschreibung', () => {
   test('?lang= in der Adresse hat Vorrang und setzt die Sprachfassung als Canonical', () => {
     const p = openPage({ url: 'https://example.test/?lang=ja', storage: { lang: 'fr' } });
     assert.equal(p.doc.documentElement.lang, 'ja');
-    assert.equal(p.$('link[rel="canonical"]').href, 'https://alex-3015.github.io/mechabellum-konter/?lang=ja');
+    assert.equal(p.$('link[rel="canonical"]').href, SITE + '?lang=ja');
     assert.match(p.$('meta[name="description"]').getAttribute('content'), /34/);
   });
 
   test('ungültige Sprache in der Adresse wird ignoriert, Canonical ist die Startseite', () => {
     const p = openPage({ url: 'https://example.test/?lang=xx' });
     assert.equal(p.doc.documentElement.lang, 'de');
-    assert.equal(p.$('link[rel="canonical"]').href, 'https://alex-3015.github.io/mechabellum-konter/');
+    assert.equal(p.$('link[rel="canonical"]').href, SITE);
   });
 
   test('Sprachwahl schreibt die Sprache in die Adresse und aktualisiert Canonical', () => {
@@ -465,7 +466,7 @@ describe('Adresse, Canonical und Beschreibung', () => {
     sel.value = 'ko';
     sel.dispatchEvent(new p.win.Event('change'));
     assert.equal(p.win.location.search, '?lang=ko');
-    assert.equal(p.$('link[rel="canonical"]').href, 'https://alex-3015.github.io/mechabellum-konter/?lang=ko');
+    assert.equal(p.$('link[rel="canonical"]').href, SITE + '?lang=ko');
     assert.equal(p.$$('link[rel="canonical"]').length, 1);
   });
 

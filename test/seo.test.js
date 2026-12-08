@@ -8,7 +8,7 @@ const { build, main } = require('../scripts/build');
 const { ROOT, tmpRoot, editJson, openPage } = require('./helpers');
 
 const real = build();
-const SITE = 'https://alex-3015.github.io/mechabellum-konter/';
+const SITE = require('../package.json').homepage;
 const enTr = () => seo.translator({ strings: real.strings, source: 'de', lang: 'en', data: real.data });
 
 test('pairsOf: beide Richtungen, keine Doppelten, unbekannte IDs übergangen', () => {

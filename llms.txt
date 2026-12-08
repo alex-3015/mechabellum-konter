@@ -2,8 +2,8 @@
 
 > Mechabellum counter chart: which unit counters which, with reasons and tech toggles. All 34 units, up to date for patch 2.1.0.3.
 
-- Website: https://alex-3015.github.io/mechabellum-konter/
-- Languages: English (https://alex-3015.github.io/mechabellum-konter/?lang=en), Deutsch (https://alex-3015.github.io/mechabellum-konter/?lang=de), Français (https://alex-3015.github.io/mechabellum-konter/?lang=fr), Español (castellano) (https://alex-3015.github.io/mechabellum-konter/?lang=es), Español (latinoamericano) (https://alex-3015.github.io/mechabellum-konter/?lang=es-419), Polski (https://alex-3015.github.io/mechabellum-konter/?lang=pl), Русский (https://alex-3015.github.io/mechabellum-konter/?lang=ru), 日本語 (https://alex-3015.github.io/mechabellum-konter/?lang=ja), 한국어 (https://alex-3015.github.io/mechabellum-konter/?lang=ko), 简体中文 (https://alex-3015.github.io/mechabellum-konter/?lang=zh-CN), 繁體中文 (https://alex-3015.github.io/mechabellum-konter/?lang=zh-TW)
+- Website: https://mechabellum.byalexity.com/
+- Languages: English (https://mechabellum.byalexity.com/?lang=en), Deutsch (https://mechabellum.byalexity.com/?lang=de), Français (https://mechabellum.byalexity.com/?lang=fr), Español (castellano) (https://mechabellum.byalexity.com/?lang=es), Español (latinoamericano) (https://mechabellum.byalexity.com/?lang=es-419), Polski (https://mechabellum.byalexity.com/?lang=pl), Русский (https://mechabellum.byalexity.com/?lang=ru), 日本語 (https://mechabellum.byalexity.com/?lang=ja), 한국어 (https://mechabellum.byalexity.com/?lang=ko), 简体中文 (https://mechabellum.byalexity.com/?lang=zh-CN), 繁體中文 (https://mechabellum.byalexity.com/?lang=zh-TW)
 - Patch: 2.1.0.3 (2026-12-03), 34 units
 - Made by byAlexity: https://www.byalexity.com/
 - Unofficial fan project. Mechabellum and all game content belong to Game River.
