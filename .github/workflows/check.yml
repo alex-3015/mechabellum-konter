@@ -35,4 +35,4 @@ jobs:
       - name: Seite bauen
         run: npm run all
       - name: Gebaute Dateien sind aktuell
-        run: git diff --exit-code -- index.html data/icons.json data/techs.page.json
+        run: git diff --exit-code -- index.html llms.txt sitemap.xml data/icons.json data/techs.page.json

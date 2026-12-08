@@ -5,16 +5,21 @@
 const fs = require('fs');
 const path = require('path');
 const { check, unitNamesByEnglish } = require('./check-i18n');
+const seo = require('./seo');
 const ROOT = path.join(__dirname, '..');
 
 // "<" maskieren, damit kein "</script>" im eingebetteten JSON landet
 const safe = s => s.replace(/</g, '\\u003c');
 
 // Setzt Code und Daten in die Vorlage ein (Funktionen als Ersatz, damit "$" im Inhalt nichts auslöst)
-function assemble(template, { boot, styles, app, data, icons, techs, i18n }) {
+function assemble(template, { boot = '', styles = '', list = '', app = '', head = '', counterList = '', wordmark = '', data, icons, techs, i18n }) {
   return template
+    .replace('/*__HEAD__*/', () => head)
+    .replace('/*__COUNTER_LIST__*/', () => counterList)
+    .replace('/*__WORDMARK__*/', () => wordmark)
     .replace('/*__BOOT__*/', () => boot)
     .replace('/*__STYLES__*/', () => styles)
+    .replace('/*__LIST__*/', () => list)
     .replace('/*__APP__*/', () => app)
     .replace('/*__UNIT_DATA__*/', () => safe(JSON.stringify(data)))
     .replace('/*__ICON_DATA__*/', () => safe(icons))
@@ -58,13 +63,20 @@ function build({ root = ROOT, allowMissing = false } = {}) {
 
   const strings = {};
   res.languages.forEach(({ code }) => { if (fs.existsSync(R('i18n', code + '.json'))) strings[code] = readJson('i18n', code + '.json'); });
+  // Adresse der Seite (für Vorschau-Tags, Sprachfassungen und Sitemap)
+  const site = readJson('package.json').homepage || '';
+  data.site = site;
+  // Statische Fassung auf Englisch (für Suchmaschinen, KI-Crawler und Link-Vorschauen); die Seite übersetzt danach
+  const tr = seo.translator({ strings, source: res.source, lang: strings.en ? 'en' : res.source, data });
+  const ctx = { site, data, languages: res.languages, tr };
   const src = f => read('src', f).replace(/\n$/, '');
-  const html = assemble(read('src', 'template.html'), {
-    boot: src('boot.js'), styles: src('styles.css'), app: src('app.js'),
+  const html = assemble(seo.prefill(read('src', 'template.html'), tr.t), {
+    head: seo.headTags(ctx), counterList: seo.counterListHtml(data, tr), wordmark: src('wordmark.svg'),
+    boot: src('boot.js'), styles: src('styles.css'), list: src('list.js'), app: src('app.js'),
     data, icons: read('data', 'icons.json'), techs: read('data', 'techs.page.json'),
     i18n: { languages: res.languages, strings }
   });
-  return { ...res, problems, html, data, strings };
+  return { ...res, problems, html, data, strings, llms: seo.llmsTxt(ctx), sitemap: seo.sitemapXml(ctx) };
 }
 
 function main({ env = process.env, root = ROOT, log = console.log, exit = process.exit } = {}) {
@@ -80,8 +92,10 @@ function main({ env = process.env, root = ROOT, log = console.log, exit = proces
     return exit(1);
   }
   fs.writeFileSync(path.join(root, 'index.html'), r.html);
+  fs.writeFileSync(path.join(root, 'llms.txt'), r.llms);
+  fs.writeFileSync(path.join(root, 'sitemap.xml'), r.sitemap);
   log(`Einheiten: ${r.data.units.length} | Sprachen eingebettet: ${Object.keys(r.strings).join(', ')} | Größe: ${Math.round(r.html.length / 1024)} KB`);
-  log('geschrieben: index.html');
+  log('geschrieben: index.html, llms.txt, sitemap.xml');
   return exit(0);
 }
 

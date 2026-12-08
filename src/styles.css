@@ -257,6 +257,9 @@ h1 b { color: var(--accent); font-weight: 700; }
 .tech-opt .box { width: 18px; height: 18px; margin-top: 1px; border: 1.5px solid var(--muted); border-radius: 4px; display: grid; place-items: center; font-size: 12px; line-height: 1; }
 .tech-opt[aria-pressed="true"] .box { border-color: var(--accent); background: var(--accent); color: var(--bg); }
 .tech-name { font: 600 15px/1.2 var(--font-ui); }
+
+/* Zeile mit Name und Kennzeichnung: Höhe nur aus den Inhalten (wie früher im Quirks-Modus) */
+.tech-opt > span:last-child { line-height: 1; }
 .tech-eff { display: block; font-size: 13.5px; line-height: 1.35; margin-top: 3px; }
 .tech-game { display: block; font-size: 12.5px; line-height: 1.35; color: var(--muted); margin-top: 3px; }
 .techbar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: -4px 0 14px; font: 500 14px var(--font-ui); color: var(--muted); }
@@ -269,7 +272,7 @@ h1 b { color: var(--accent); font-weight: 700; }
 .linkbtn { background: none; border: 0; padding: 0 4px; color: var(--muted); text-decoration: underline; cursor: pointer; font: 500 13px var(--font-ui); }
 .tile[data-tend="1"] { border-style: dashed; }
 .ttech { color: var(--accent); font-weight: 700; }
-.row .rn { font: 600 16px/1.1 var(--font-ui); }
+.row .rn { display: block; font: 600 16px/1.1 var(--font-ui); }
 .row .rw { display: block; font: 400 13.5px/1.3 var(--font-body); color: var(--muted); margin-top: 1px; }
 .row .rw em { font-style: normal; opacity: .75; }
 .empty { color: var(--muted); font-size: 14px; padding: 4px 6px; }
@@ -295,6 +298,25 @@ footer p { margin: 4px 0; }
 .info[open] > summary::before { transform: rotate(90deg); }
 .info > summary:hover { color: var(--fg); }
 .info-body { margin-top: 8px; max-width: 80ch; }
+
+/* Konter-Liste: alle Einheiten mit Begründungen, aufgeklappt über die volle Breite */
+.info-list[open] { flex-basis: 100%; }
+.counter-list { max-width: none; columns: 3 280px; column-gap: 28px; }
+.cl-unit { break-inside: avoid; margin: 0 0 12px; }
+.cl-unit h3 { margin: 0 0 2px; font: 600 14px var(--font-ui); letter-spacing: .03em; color: var(--fg); }
+.cl-unit p { margin: 6px 0 2px; }
+.cl-unit ul { margin: 0; padding-left: 16px; }
+.cl-unit li { margin: 1px 0; }
+.cl-unit b { font-weight: 500; color: var(--fg); }
+
+/* byAlexity: Wortmarke als Link, unten rechts */
+.madeby {
+  display: inline-flex; align-items: center; gap: 8px; margin-left: auto;
+  font: 600 12px var(--font-ui); letter-spacing: .04em; color: var(--muted); text-decoration: none;
+}
+.madeby:hover, .madeby:focus-visible { color: var(--fg); }
+.madeby .wordmark { display: block; line-height: 0; }
+.madeby svg { display: block; width: auto; height: 26px; overflow: visible; }
 
 /* Ko-fi: oben rechts in der Kopfzeile, dezent, aber immer sichtbar */
 .kofi {

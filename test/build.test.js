@@ -48,13 +48,13 @@ test('enrich meldet Datenfehler und ergänzt Namen', () => {
 });
 
 test('build bricht bei Sprachfehlern und Datenfehlern ab', () => {
-  const root = tmpRoot(['data', 'i18n', 'src']);
+  const root = tmpRoot(['data', 'i18n', 'src', 'package.json']);
   editJson(root, 'i18n/en.json', j => { delete j['ui.brand']; });
   const r = build({ root });
   assert.equal(r.html, null);
   assert.ok(r.errors.length > 0);
 
-  const root2 = tmpRoot(['data', 'i18n', 'src']);
+  const root2 = tmpRoot(['data', 'i18n', 'src', 'package.json']);
   editJson(root2, 'data/units.json', d => { delete d.units[0].stage; });
   const r2 = build({ root: root2 });
   assert.equal(r2.html, null);
@@ -62,7 +62,7 @@ test('build bricht bei Sprachfehlern und Datenfehlern ab', () => {
 });
 
 test('main schreibt index.html oder meldet Fehler', () => {
-  const root = tmpRoot(['data', 'i18n', 'src']);
+  const root = tmpRoot(['data', 'i18n', 'src', 'package.json']);
   const logs = [];
   let code;
   main({ env: {}, root, log: (...a) => logs.push(a.join(' ')), exit: c => { code = c; } });

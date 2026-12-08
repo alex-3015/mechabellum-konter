@@ -21,7 +21,7 @@ Diese Regeln gelten für alle Änderungen an diesem Repository, egal ob von Mens
 ## Weitere Regeln
 
 - `index.html` wird mit `npm run all` gebaut und nie von Hand bearbeitet. Die committete `index.html` muss zum Quellstand passen, auch das prüft die CI.
-- Quellen der Seite: `src/template.html` (HTML), `src/app.js` und `src/boot.js` (Logik), `src/styles.css` (Styles). Der Build setzt sie in `index.html` ein.
+- Quellen der Seite: `src/template.html` (HTML), `src/app.js`, `src/boot.js` und `src/list.js` (Logik), `src/styles.css` (Styles), `src/wordmark.svg`. Der Build setzt sie in `index.html` ein und erzeugt dazu `llms.txt` und `sitemap.xml`; Meta-Tags, Vorschau-Tags und strukturierte Daten kommen aus `scripts/seo.js`. Seitentitel und Beschreibung stehen als `ui.docTitle` und `ui.metaDescription` in den Sprachdateien.
 - `npm run verify` muss fehlerfrei durchlaufen: ESLint und Stylelint ohne Befunde, Sprachprüfung, Tests mit mindestens 95 % Abdeckung (Zeilen, Zweige, Funktionen). Die CI erzwingt das. Neue oder geänderte Logik bekommt Tests in `test/`; Linter-Regeln werden nicht abgeschwächt, um Befunde loszuwerden.
 - `main` ist geschützt: Änderungen nur per Pull Request, Merges nur durch den Repo-Inhaber.
 - Konter-Regeln für Techs sind sprachunabhängig (`noAir`-Merkmal in `data/units.json`, `set`/`add`/`weaken` in `data/techs.config.js`).
