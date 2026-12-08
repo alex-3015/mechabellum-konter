@@ -6,11 +6,12 @@ const { JSDOM } = require('jsdom');
 const { build, assemble } = require('../scripts/build');
 const boot = require('../src/boot');
 const app = require('../src/app');
+const list = require('../src/list');
 
 const ROOT = path.join(__dirname, '..');
 
 // Kopie der angegebenen Projektordner in ein neues temporäres Verzeichnis
-function tmpRoot(dirs = ['data', 'i18n', 'src', 'icons']) {
+function tmpRoot(dirs = ['data', 'i18n', 'src', 'icons', 'package.json']) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'mbk-'));
   dirs.forEach(d => fs.cpSync(path.join(ROOT, d), path.join(dir, d), { recursive: true }));
   return dir;
@@ -44,20 +45,21 @@ function pageHtml(mutate) {
   const p = baseParts();
   if (mutate) mutate(p);
   return assemble(p.template, {
-    boot: '', styles: '', app: '',
+    boot: '', styles: '', app: '', head: '<meta name="description" content="">',
     data: p.data, icons: JSON.stringify(p.icons), techs: JSON.stringify(p.techs),
     i18n: { languages: p.languages, strings: p.strings }
   });
 }
 
 // Öffnet die Seite in jsdom und startet boot.js und app.js wie im Browser
-function openPage({ mutate, languages = ['de-DE'], language, storage = {}, before } = {}) {
-  const dom = new JSDOM(pageHtml(mutate), { url: 'https://example.test/', pretendToBeVisual: true });
+function openPage({ mutate, languages = ['de-DE'], language, storage = {}, before, url = 'https://example.test/' } = {}) {
+  const dom = new JSDOM(pageHtml(mutate), { url, pretendToBeVisual: true });
   const win = dom.window;
   Object.defineProperty(win.navigator, 'languages', { get: () => languages, configurable: true });
   if (language !== undefined) Object.defineProperty(win.navigator, 'language', { get: () => language, configurable: true });
   Object.entries(storage).forEach(([k, v]) => win.localStorage.setItem('mbk.' + k, v));
   win.HTMLElement.prototype.scrollIntoView = function scrollIntoView() { this.dataset.scrolled = '1'; };
+  win.MBK_LIST = list;
   if (before) before(win);
   boot(win);
   app(win);

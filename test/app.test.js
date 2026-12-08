@@ -444,3 +444,45 @@ describe('Klicks ins Leere, Suche und Tastatur', () => {
     assert.notEqual(p.doc.activeElement, q);
   });
 });
+
+describe('Adresse, Canonical und Beschreibung', () => {
+  test('?lang= in der Adresse hat Vorrang und setzt die Sprachfassung als Canonical', () => {
+    const p = openPage({ url: 'https://example.test/?lang=ja', storage: { lang: 'fr' } });
+    assert.equal(p.doc.documentElement.lang, 'ja');
+    assert.equal(p.$('link[rel="canonical"]').href, 'https://alex-3015.github.io/mechabellum-konter/?lang=ja');
+    assert.match(p.$('meta[name="description"]').getAttribute('content'), /34/);
+  });
+
+  test('ungültige Sprache in der Adresse wird ignoriert, Canonical ist die Startseite', () => {
+    const p = openPage({ url: 'https://example.test/?lang=xx' });
+    assert.equal(p.doc.documentElement.lang, 'de');
+    assert.equal(p.$('link[rel="canonical"]').href, 'https://alex-3015.github.io/mechabellum-konter/');
+  });
+
+  test('Sprachwahl schreibt die Sprache in die Adresse und aktualisiert Canonical', () => {
+    const p = openPage();
+    const sel = p.$('#langsel');
+    sel.value = 'ko';
+    sel.dispatchEvent(new p.win.Event('change'));
+    assert.equal(p.win.location.search, '?lang=ko');
+    assert.equal(p.$('link[rel="canonical"]').href, 'https://alex-3015.github.io/mechabellum-konter/?lang=ko');
+    assert.equal(p.$$('link[rel="canonical"]').length, 1);
+  });
+
+  test('Adresse nicht änderbar: Sprache wechselt trotzdem', () => {
+    const p = openPage({ before: win => { win.history.replaceState = () => { throw new Error('gesperrt'); }; } });
+    const sel = p.$('#langsel');
+    sel.value = 'pl';
+    sel.dispatchEvent(new p.win.Event('change'));
+    assert.equal(p.doc.documentElement.lang, 'pl');
+  });
+
+  test('ohne Seitenadresse kein Canonical, ohne Beschreibungs-Tag kein Fehler', () => {
+    const p = openPage({
+      mutate: d => { delete d.data.site; },
+      before: win => win.document.querySelector('meta[name="description"]').remove()
+    });
+    assert.equal(p.$('link[rel="canonical"]'), null);
+  });
+
+});

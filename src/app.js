@@ -22,6 +22,7 @@
   const LANGS = (I18N.languages || []).filter(l => I18N.strings && I18N.strings[l.code]);
   const SOURCE = (LANGS.find(l => l.source) || { code: 'de' }).code;
   const STR = I18N.strings || {};
+  const LIST = win.MBK_LIST;
   const CLASS_ORDER = ['small', 'medium', 'large', 'giant', 'air', 'titan'];
   const MARK = { good: '▲', bad: '▼' };
 
@@ -83,7 +84,11 @@
     if (p.startsWith('es')) return p === 'es' || p === 'es-es' ? 'es' : 'es-419';
     return p.split('-')[0];
   }
+  // Sprache aus der Adresse (?lang=de), z. B. aus geteilten Links und für Suchmaschinen
+  let urlLang = new URL(win.location.href).searchParams.get('lang');
+  if (!STR[urlLang]) urlLang = null;
   function detectLang() {
+    if (urlLang) return urlLang;
     const saved = store.get('lang');
     if (saved && STR[saved]) return saved;
     const nav = win.navigator;
@@ -161,20 +166,7 @@
   }
 
   function basePairs(x) {
-    const out = [], seen = new Set();
-    const push = (dir, other, whyKey, noAir) => {
-      if (seen.has(other) || !byId[other]) return;
-      seen.add(other);
-      out.push({ dir, id: other, whyKey, noAir: !!noAir, a: dir === 'good' ? byId[other] : x, b: dir === 'good' ? x : byId[other] });
-    };
-    x.weak.forEach(r => push('good', r.id, `why.w.${x.id}.${r.id}`, r.noAir));
-    x.strong.forEach(r => push('bad', r.id, `why.s.${x.id}.${r.id}`, r.noAir));
-    units.forEach(u => {
-      if (u.id === x.id) return;
-      u.strong.forEach(r => { if (r.id === x.id) push('good', u.id, `why.s.${u.id}.${x.id}`, r.noAir); });
-      u.weak.forEach(r => { if (r.id === x.id) push('bad', u.id, `why.w.${u.id}.${x.id}`, r.noAir); });
-    });
-    return out;
+    return LIST.pairsOf(units, x).map(p => ({ ...p, a: p.dir === 'good' ? byId[p.id] : x, b: p.dir === 'good' ? x : byId[p.id] }));
   }
 
   function evaluate(x, act) {
@@ -281,7 +273,35 @@
       // ungültiges Datum: Rohwert anzeigen
     }
     document.getElementById('patch').textContent = t('ui.patchLine', { count: units.length, patch: DATA.patch || '?', date });
+    const desc = document.querySelector('meta[name="description"]');
+    if (desc) desc.setAttribute('content', t('ui.metaDescription', { patch: DATA.patch || '?', count: units.length }));
+    updateCanonical();
     renderFooter();
+    document.getElementById('counter-list').innerHTML = LIST.counterList(units, { lang, t, nm, has, esc });
+  }
+
+  // Kanonische Adresse: Startseite oder die Sprachfassung, wenn die Sprache in der Adresse steht
+  function updateCanonical() {
+    if (!DATA.site) return;
+    let link = document.querySelector('link[rel="canonical"]');
+    if (!link) {
+      link = document.createElement('link');
+      link.rel = 'canonical';
+      document.head.appendChild(link);
+    }
+    link.href = DATA.site + (urlLang ? '?lang=' + lang : '');
+  }
+  // Nach einer Sprachwahl im Menü steht die Sprache in der Adresse, damit geteilte Links sie behalten
+  function setUrlLang() {
+    urlLang = lang;
+    try {
+      const u = new URL(win.location.href);
+      u.searchParams.set('lang', lang);
+      win.history.replaceState(null, '', u.toString());
+    } catch {
+      // Adresse nicht änderbar (z. B. Sandbox): Sprache gilt trotzdem
+    }
+    updateCanonical();
   }
 
   // Gruppierung: nach Klasse oder wie im Spiel nach Stufe I–IV
@@ -534,7 +554,10 @@
     matches();
     refresh();
   }
-  langSel.addEventListener('change', () => applyLang(langSel.value));
+  langSel.addEventListener('change', () => {
+    applyLang(langSel.value);
+    setUrlLang();
+  });
 
   function setGrouping(mode) {
     grouping = mode === 'stage' ? 'stage' : 'class';

@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "Cheat-Sheet für Mechabellum: welche Einheit kontert welche, mit Tech-Schaltern aus den Spieldateien",
+  "homepage": "https://alex-3015.github.io/mechabellum-konter/",
   "author": "Alex (alex-3015)",
   "license": "MIT",
   "repository": "github:alex-3015/mechabellum-konter",

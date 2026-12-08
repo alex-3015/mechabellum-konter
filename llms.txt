@@ -1,0 +1,603 @@
+# Mechabellum Counters – Unit Counter Chart with Techs
+
+> Mechabellum counter chart: which unit counters which, with reasons and tech toggles. All 34 units, up to date for patch 2.1.0.3.
+
+- Website: https://alex-3015.github.io/mechabellum-konter/
+- Languages: English (https://alex-3015.github.io/mechabellum-konter/?lang=en), Deutsch (https://alex-3015.github.io/mechabellum-konter/?lang=de), Français (https://alex-3015.github.io/mechabellum-konter/?lang=fr), Español (castellano) (https://alex-3015.github.io/mechabellum-konter/?lang=es), Español (latinoamericano) (https://alex-3015.github.io/mechabellum-konter/?lang=es-419), Polski (https://alex-3015.github.io/mechabellum-konter/?lang=pl), Русский (https://alex-3015.github.io/mechabellum-konter/?lang=ru), 日本語 (https://alex-3015.github.io/mechabellum-konter/?lang=ja), 한국어 (https://alex-3015.github.io/mechabellum-konter/?lang=ko), 简体中文 (https://alex-3015.github.io/mechabellum-konter/?lang=zh-CN), 繁體中文 (https://alex-3015.github.io/mechabellum-konter/?lang=zh-TW)
+- Patch: 2.1.0.3 (2026-12-03), 34 units
+- Made by byAlexity: https://www.byalexity.com/
+- Unofficial fan project. Mechabellum and all game content belong to Game River.
+
+Ratings reflect community consensus for units without special techs. Specialists, unit levels, and pure stat buffs are not taken into account.
+
+## Counters by unit
+
+### Abyss
+
+Counters Abyss:
+- Wasp: swarm vs. single target
+- Farseer: strong anti-air
+- Melting Point: beam melts giants
+
+Abyss counters:
+- Fortress: laser hits giants multiple times
+- War Factory: laser hits giants multiple times
+- Mountain: laser hits giants multiple times
+- Scorpion: can’t hit air
+
+### Arclight
+
+Counters Arclight:
+- Marksman: ranged damage from out of range
+- Phoenix: can’t hit air
+- Sabertooth: high single-target damage destroys it
+- Hacker: turns it against you
+- Rhino: too tanky for its damage
+
+Arclight counters:
+- Crawler: chain splash shreds swarms
+- Fang: chain splash shreds swarms
+- Hound: tankier, splash hits them all
+- Mustang: splash vs. light groups
+
+### Centurion
+
+Counters Centurion:
+- Crawler: single shots vs. swarms
+- Fang: single shots vs. swarms
+- Wasp: single shots vs. air swarms
+- Fortress: more HP and damage
+
+Centurion counters:
+- Sledgehammer: strong single-target damage vs. medium units
+- Fire Badger: outranges and cracks them
+- Typhoon: strong single-target damage
+- Wraith: hits air with focus fire
+
+### Crawler
+
+Counters Crawler:
+- Arclight: splash shreds swarms
+- Fire Badger: flame splash vs. chaff
+- Vulcan: huge flame splash
+- Wraith: can’t hit air
+- Hound: splash vs. swarms
+- Tarantula: splash vs. swarms
+- Typhoon: rapid fire vs. small units
+
+Crawler counters:
+- Marksman: overruns single-shot snipers
+- Melting Point: beam wasted on chaff
+- Sabertooth: slow shots vs. masses
+- Steel Ball: blocks and draws the beam
+- Centurion: single shots vs. swarms
+- Death Knell: beams wasted on chaff
+- Hacker: too many cheap targets
+- Sandworm: blocks, splash is wasted
+- Stormcaller: runs right in, low HP
+
+### Death Knell
+
+Counters Death Knell:
+- Melting Point: beam melts titans
+- Crawler: beams wasted on chaff
+- Void Eye: many cheap bodies, high damage
+- Steel Ball: beam melts big targets
+
+Death Knell counters:
+- Fortress: four beams melt giants
+- Vulcan: four beams melt giants
+- Overlord: hits air, melts giants
+- Sledgehammer: too much HP for them
+
+### Fang
+
+Counters Fang:
+- Hound: splash vs. swarms
+- Fire Badger: flame splash vs. chaff
+- Vulcan: huge flame splash
+- Typhoon: rapid fire shreds small units
+- Arclight: chain splash shreds swarms
+- Mustang: faster, more HP
+- Tarantula: splash vs. swarms
+- Wraith: splash vs. swarms
+
+Fang counters:
+- Marksman: many bodies vs. single shots
+- Melting Point: beam wasted on chaff
+- Wasp: hits air, more range
+- Phoenix: overkill on cheap targets
+- Centurion: single shots vs. swarms
+- Hacker: too many cheap targets
+- Raiden: cheap anti-air in numbers
+- Sabertooth: slow shots vs. masses
+- Sandworm: chaff stalls it
+
+### Farseer
+
+Counters Farseer:
+- Sabertooth: high single-target damage on the ground
+- Hacker: turns it against you
+- Fortress: more HP and damage
+- Sandworm: surfaces right beneath it
+- War Factory: too much HP for them
+
+Farseer counters:
+- Phantom Ray: flak splash, intercepts missiles
+- Wraith: strong anti-air
+- Raiden: strong anti-air
+- Overlord: strong anti-air
+- Abyss: strong anti-air
+
+### Fire Badger
+
+Counters Fire Badger:
+- Scorpion: splash wipes the whole group
+- Hacker: turns them against you
+- Raiden: can’t hit air
+- Fortress: armored, chip damage bounces off
+- Centurion: outranges and cracks them
+- Phantom Ray: can’t hit air
+- Vortex: lots of HP, focus fire
+
+Fire Badger counters:
+- Crawler: flame splash vs. chaff
+- Fang: flame splash vs. chaff
+- Mustang: burns down light units
+- Hound: tankier, splash hits them all
+
+### Fortress
+
+Counters Fortress:
+- Melting Point: beam melts giants
+- Abyss: laser hits giants multiple times
+- Mountain: titan with far more firepower
+- War Factory: titan with far more HP
+- Death Knell: four beams melt giants
+
+Fortress counters:
+- Sledgehammer: more HP and splash
+- Sabertooth: more HP and damage
+- Scorpion: more HP and damage
+- Sandworm: tanks it and tears it apart
+- Centurion: more HP and damage
+- Farseer: more HP and damage
+- Fire Badger: armored, chip damage bounces off
+- Typhoon: chip damage vs. lots of HP
+- Vortex: more HP and damage
+
+### Hacker
+
+Counters Hacker:
+- Crawler: too many cheap targets
+- Fang: too many cheap targets
+- Mustang: fast, many bodies
+- Phoenix: can’t hit air
+
+Hacker counters:
+- Sledgehammer: takes over strong units
+- Tarantula: takes over strong units
+- Sabertooth: takes over strong units
+- Scorpion: hijacked splash hits its own side
+- Arclight: turns it against you
+- Farseer: turns it against you
+- Fire Badger: turns them against you
+
+### Hound
+
+Counters Hound:
+- Void Eye: high single-target damage, more range
+- Sledgehammer: tankier, with better splash
+- Vortex: tough frontliner, strong single-target damage
+- Wasp: can’t hit air
+- Arclight: tankier, splash hits them all
+- Fire Badger: tankier, splash hits them all
+- Raiden: can’t hit air
+- Tarantula: tankier, more splash
+- Vulcan: huge flame splash
+- Wraith: can’t hit air
+
+Hound counters:
+- Crawler: splash vs. swarms
+- Fang: splash vs. swarms
+- Mustang: splash hits light groups
+- Typhoon: efficient in numbers early
+
+### Marksman
+
+Counters Marksman:
+- Crawler: swarm overruns single shots
+- Fang: many targets, overkill
+- Wasp: fast swarm, many bodies
+- Stormcaller: artillery splash from farther away
+- Rhino: charges into the ranged units
+- Sandworm: surfaces in the backline
+
+Marksman counters:
+- Phoenix: hits air, longer range
+- Raiden: focused damage vs. giant air
+- Overlord: focused damage vs. giant air
+- Void Eye: far outranges it
+- Arclight: ranged damage from out of range
+- Phantom Ray: long-range anti-air
+- Wraith: long-range anti-air
+
+### Melting Point
+
+Counters Melting Point:
+- Crawler: beam wasted on chaff
+- Fang: beam wasted on chaff
+- Wasp: beam wasted on the swarm
+- Stormcaller: missiles from far away
+- Sledgehammer: multiple bodies, beam has to switch
+- Steel Ball: closes in fast, melts giants
+
+Melting Point counters:
+- Fortress: beam melts giants
+- Sandworm: beam melts giants
+- Vulcan: beam melts giants
+- Mountain: beam melts titans
+- Abyss: beam melts giants
+- Death Knell: beam melts titans
+- Overlord: beam melts giants
+- Rhino: beam melts big targets
+- War Factory: beam melts titans
+- Wraith: beam melts big targets
+
+### Mountain
+
+Counters Mountain:
+- Melting Point: beam melts titans
+- Abyss: laser hits giants multiple times
+- Steel Ball: beam melts big targets
+- Raiden: can’t hit air
+
+Mountain counters:
+- Fortress: titan with far more firepower
+- Sandworm: titan with far more firepower
+- Vulcan: titan with far more firepower
+- War Factory: titan vs. titan: more firepower
+
+### Mustang
+
+Counters Mustang:
+- Arclight: splash vs. light groups
+- Fire Badger: flame splash vs. light units
+- Vulcan: huge flame splash
+- Tarantula: splash and lots of HP
+- Hound: splash hits light groups
+- Sledgehammer: splash vs. light groups
+- Typhoon: rapid fire vs. small units
+
+Mustang counters:
+- Wasp: anti-air vs. swarms
+- Fang: faster, more HP
+- Void Eye: flanks and overruns it
+- Hacker: too many targets to hijack
+- Phoenix: anti-air, many bodies
+
+### Overlord
+
+Counters Overlord:
+- Marksman: focused damage vs. giant air
+- Wasp: swarm vs. single target
+- Farseer: strong anti-air
+- Melting Point: beam melts giants
+- Death Knell: hits air, melts giants
+
+Overlord counters:
+- Sabertooth: can’t hit air
+- Tarantula: can’t hit air
+- Scorpion: can’t hit air
+- Vulcan: can’t hit air
+- War Factory: can’t hit air
+
+### Phantom Ray
+
+Counters Phantom Ray:
+- Marksman: long-range anti-air
+- Phoenix: outranges it in the air
+- Farseer: flak splash, missile interception
+- Raiden: lightning shreds medium air
+
+Phantom Ray counters:
+- Tarantula: can’t hit air
+- Sabertooth: can’t hit air
+- Sledgehammer: can’t hit air
+- Fire Badger: can’t hit air
+- Wraith: missile burst vs. air units
+
+### Phoenix
+
+Counters Phoenix:
+- Marksman: outranges it, hits air
+- Wasp: fast swarm, many bodies
+- Raiden: more HP and damage
+- Mustang: anti-air, many bodies
+- Fang: overkill on cheap targets
+
+Phoenix counters:
+- Sabertooth: can’t hit air
+- Tarantula: can’t hit air
+- Stormcaller: can’t hit air
+- Vulcan: can’t hit air
+- Arclight: can’t hit air
+- Hacker: can’t hit air
+- Phantom Ray: outranges it in the air
+- Rhino: can’t hit air
+- Scorpion: can’t hit air
+- Void Eye: can’t hit air
+- Vortex: can’t hit air
+
+### Raiden
+
+Counters Raiden:
+- Marksman: focused damage vs. giant air
+- Wasp: swarm vs. single target
+- Farseer: strong anti-air
+- Fang: cheap anti-air in numbers
+
+Raiden counters:
+- Hound: can’t hit air
+- Sledgehammer: can’t hit air
+- Fire Badger: can’t hit air
+- Phantom Ray: lightning shreds medium air
+- Mountain: can’t hit air
+- Phoenix: more HP and damage
+- Steel Ball: can’t hit air
+- Typhoon: lightning damage shreds it
+- Void Eye: can’t hit air
+- Vortex: can’t hit air
+
+### Rhino
+
+Counters Rhino:
+- Steel Ball: beam melts big targets
+- Sabertooth: single-target damage before contact
+- Melting Point: beam melts big targets
+- Phoenix: can’t hit air
+
+Rhino counters:
+- Marksman: charges into the ranged units
+- Sledgehammer: high melee damage, lots of HP
+- Arclight: too tanky for its damage
+- Vulcan: tanks it and tears it apart
+- Stormcaller: charges in, low HP
+
+### Sabertooth
+
+Counters Sabertooth:
+- Crawler: slow shots vs. masses
+- Fang: slow shots vs. masses
+- Void Eye: multiple bodies, high damage
+- Phoenix: can’t hit air
+- Fortress: more HP and damage
+- Hacker: takes over strong units
+- Overlord: can’t hit air
+- Phantom Ray: can’t hit air
+- Steel Ball: beam melts big targets
+- War Factory: titan with far more HP
+
+Sabertooth counters:
+- Tarantula: high single-target damage vs. a single body
+- Arclight: single-target damage shreds it
+- Vulcan: outranges and cracks it
+- Rhino: kills it before contact
+- Farseer: high single-target damage on the ground
+- Vortex: higher single-target damage
+
+### Sandworm
+
+Counters Sandworm:
+- Crawler: blocks, splash is wasted
+- Fang: chaff stalls it
+- Fortress: more HP, ranged damage
+- War Factory: titan with far more HP
+- Melting Point: beam melts giants
+- Mountain: titan with far more firepower
+
+Sandworm counters:
+- Marksman: surfaces in the backline
+- Sledgehammer: big melee splash
+- Tarantula: high melee damage
+- Vulcan: high melee damage
+- Farseer: surfaces right beneath it
+
+### Scorpion
+
+Counters Scorpion:
+- Stormcaller: shells it from out of range
+- Phoenix: can’t hit air
+- Hacker: hijacked splash hits its own side
+- Overlord: can’t hit air
+- Abyss: can’t hit air
+- Fortress: more HP and damage
+
+Scorpion counters:
+- Sledgehammer: big splash vs. groups
+- Fire Badger: one shot hits the whole group
+- Steel Ball: big splash vs. groups
+- Typhoon: high damage vs. medium units
+
+### Sledgehammer
+
+Counters Sledgehammer:
+- Scorpion: big splash vs. groups
+- Hacker: turns them against you
+- Fortress: more HP and splash
+- Raiden: can’t hit air
+- Centurion: strong single-target damage vs. medium units
+- Death Knell: too much HP for them
+- Phantom Ray: can’t hit air
+- Rhino: high melee damage, lots of HP
+- Sandworm: big melee splash
+- Vortex: strong vs. medium units
+
+Sledgehammer counters:
+- Hound: tankier, with better splash
+- Mustang: splash vs. light groups
+- Steel Ball: splash before the ramp-up
+- Melting Point: multiple bodies, beam has to switch
+
+### Steel Ball
+
+Counters Steel Ball:
+- Sledgehammer: splash before the ramp-up
+- Scorpion: big splash vs. groups
+- Crawler: blocks and draws the beam
+- Raiden: can’t hit air
+- Void Eye: kills them before they ramp up
+- Vortex: holds out, shoots them down
+
+Steel Ball counters:
+- Tarantula: beam melts big targets
+- Sabertooth: beam melts big targets
+- Rhino: beam melts big targets
+- Melting Point: closes in fast, melts giants
+- Death Knell: beam melts big targets
+- Mountain: beam melts big targets
+- Stormcaller: closes in fast, low HP
+
+### Stormcaller
+
+Counters Stormcaller:
+- Crawler: runs right in, low HP
+- Steel Ball: closes in fast, low HP
+- Rhino: charges in, low HP
+- Phoenix: can’t hit air
+
+Stormcaller counters:
+- Tarantula: shells it from out of range
+- Scorpion: shells it from out of range
+- Melting Point: missiles from far away
+- Marksman: splash from farther away
+- Vulcan: shells it from out of range
+
+### Tarantula
+
+Counters Tarantula:
+- Sabertooth: high single-target damage
+- Stormcaller: shells it from out of range
+- Phoenix: can’t hit air
+- Void Eye: cracks armor from the second line
+- Hacker: takes over strong units
+- Overlord: can’t hit air
+- Phantom Ray: can’t hit air
+- Sandworm: high melee damage
+- Steel Ball: beam melts big targets
+
+Tarantula counters:
+- Crawler: splash vs. swarms
+- Fang: splash vs. swarms
+- Hound: tankier, more splash
+- Mustang: splash vs. light groups
+
+### Typhoon
+
+Counters Typhoon:
+- Scorpion: high damage vs. medium units
+- Centurion: strong single-target damage
+- Fortress: chip damage vs. lots of HP
+- Raiden: lightning damage shreds it
+- Hound: efficient in numbers early
+
+Typhoon counters:
+- Crawler: rapid fire vs. small units
+- Fang: rapid fire vs. small units
+- Wasp: rapid-fire flak shreds swarms
+- Mustang: rapid fire vs. small units
+
+### Void Eye
+
+Counters Void Eye:
+- Marksman: outranges it
+- Phoenix: can’t hit air
+- Mustang: fast, many small bodies
+- Raiden: can’t hit air
+
+Void Eye counters:
+- Sabertooth: high single-target damage, multiple bodies
+- Tarantula: cracks armor from the second line
+- Steel Ball: kills them before they ramp up
+- Hound: outranges and shreds them
+- Death Knell: many cheap bodies, high damage
+
+### Vortex
+
+Counters Vortex:
+- Sabertooth: higher single-target damage
+- Phoenix: can’t hit air
+- Raiden: can’t hit air
+- Fortress: more HP and damage
+
+Vortex counters:
+- Hound: tanky, strong single-target damage early
+- Sledgehammer: strong vs. medium units
+- Steel Ball: holds out, shoots them down
+- Fire Badger: lots of HP, focus fire
+
+### Vulcan
+
+Counters Vulcan:
+- Sabertooth: outranges and cracks it
+- Stormcaller: shells it from out of range
+- Melting Point: beam melts giants
+- Phoenix: can’t hit air
+- Death Knell: four beams melt giants
+- Mountain: titan with far more firepower
+- Overlord: can’t hit air
+- Rhino: tanks it and tears it apart
+- Sandworm: high melee damage
+
+Vulcan counters:
+- Crawler: huge flame splash
+- Fang: huge flame splash
+- Hound: huge flame splash
+- Mustang: huge flame splash
+
+### War Factory
+
+Counters War Factory:
+- Overlord: can’t hit air
+- Abyss: laser hits giants multiple times
+- Mountain: titan vs. titan: more firepower
+- Melting Point: beam melts titans
+
+War Factory counters:
+- Sabertooth: titan with far more HP
+- Fortress: titan with far more HP
+- Sandworm: titan with far more HP
+- Farseer: too much HP for them
+
+### Wasp
+
+Counters Wasp:
+- Fang: cheap anti-air, many bodies
+- Mustang: anti-air vs. swarms
+- Typhoon: rapid-fire flak shreds swarms
+- Wraith: splash vs. air swarms
+
+Wasp counters:
+- Marksman: too many fast targets
+- Phoenix: swarm vs. single shots
+- Melting Point: beam wasted on the swarm
+- Raiden: swarm vs. single target
+- Abyss: swarm vs. single target
+- Centurion: single shots vs. air swarms
+- Hound: can’t hit air
+- Overlord: swarm vs. single target
+
+### Wraith
+
+Counters Wraith:
+- Marksman: long-range anti-air
+- Farseer: strong anti-air
+- Melting Point: beam melts big targets
+- Phantom Ray: missile burst vs. air units
+- Centurion: hits air with focus fire
+
+Wraith counters:
+- Crawler: can’t hit air
+- Fang: splash vs. swarms
+- Hound: can’t hit air
+- Wasp: splash vs. air swarms

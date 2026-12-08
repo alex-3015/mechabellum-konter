@@ -42,6 +42,9 @@ Open the page online or open `index.html` directly in your browser. The file is 
 | `src/template.html` | HTML skeleton of the page |
 | `src/app.js`, `src/boot.js` | Page logic and settings applied before first paint (inserted at build time) |
 | `src/styles.css` | Styles (inserted at build time) |
+| `src/list.js` | Counter pairs and counter list, shared by page and build |
+| `src/wordmark.svg` | byAlexity wordmark for the footer |
+| `llms.txt`, `sitemap.xml` | For AI search and search engines, built together with the page |
 | `i18n/languages.json` | Supported languages (source language: German) |
 | `i18n/<language>.json` | All texts per language: UI, reasons, tags, notes, tech effects |
 | `i18n/glossary.json` | Game terms per language as a translation aid |
@@ -52,7 +55,9 @@ Open the page online or open `index.html` directly in your browser. The file is 
 | `data/techs.page.json`, `data/icons.json` | Generated, embedded into the page |
 | `icons/` | Unit images (112 px) |
 | `docs/logo.png`, `docs/logo-195.png` | Logo (390 and 195 px), e.g. as the Steam guide image |
-| `scripts/` | Build, language check, tech generation, image data, preview server, game file extraction |
+| `docs/og-image.png` | Share preview image (1200 × 630 px, Discord, Reddit, Steam …) |
+| `docs/favicon-48.png`, `docs/apple-touch-icon.png` | Favicon and home screen icon |
+| `scripts/` | Build, SEO and preview tags (`seo.js`), language check, tech generation, image data, preview server, game file extraction |
 | `test/` | Tests (Node test runner, page in jsdom) |
 | `eslint.config.js`, `stylelint.config.cjs` | Linter rules for JavaScript and CSS |
 | `.github/workflows/check.yml` | Check on every pull request |

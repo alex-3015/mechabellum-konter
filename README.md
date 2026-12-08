@@ -42,6 +42,9 @@ Die Seite online aufrufen oder `index.html` direkt im Browser öffnen. Die Datei
 | `src/template.html` | HTML-Gerüst der Seite |
 | `src/app.js`, `src/boot.js` | Seitenlogik bzw. Einstellungen vor dem ersten Zeichnen (werden beim Bauen eingesetzt) |
 | `src/styles.css` | Styles (werden beim Bauen eingesetzt) |
+| `src/list.js` | Konter-Paare und Konter-Liste, gemeinsam für Seite und Build |
+| `src/wordmark.svg` | byAlexity-Wortmarke für die Fußzeile |
+| `llms.txt`, `sitemap.xml` | Für KI-Suchen bzw. Suchmaschinen, werden mit der Seite gebaut |
 | `i18n/languages.json` | Die unterstützten Sprachen (Quellsprache: Deutsch) |
 | `i18n/<sprache>.json` | Alle Texte je Sprache: Oberfläche, Begründungen, Tags, Hinweise, Tech-Wirkungen |
 | `i18n/glossary.json` | Spielbegriffe je Sprache als Hilfe beim Übersetzen |
@@ -52,7 +55,9 @@ Die Seite online aufrufen oder `index.html` direkt im Browser öffnen. Die Datei
 | `data/techs.page.json`, `data/icons.json` | Daraus erzeugt, landen in der Seite |
 | `icons/` | Einheitenbilder (112 px) |
 | `docs/logo.png`, `docs/logo-195.png` | Logo (390 bzw. 195 px), z. B. als Bild für den Steam-Guide |
-| `scripts/` | Build, Sprachprüfung, Tech-Erzeugung, Bild-Daten, Vorschau-Server, Auslesen der Spieldateien |
+| `docs/og-image.png` | Vorschaubild beim Teilen (1200 × 630 px, Discord, Reddit, Steam …) |
+| `docs/favicon-48.png`, `docs/apple-touch-icon.png` | Favicon und Homescreen-Symbol |
+| `scripts/` | Build, SEO und Vorschau-Tags (`seo.js`), Sprachprüfung, Tech-Erzeugung, Bild-Daten, Vorschau-Server, Auslesen der Spieldateien |
 | `test/` | Tests (Node-Testrunner, Seite in jsdom) |
 | `eslint.config.js`, `stylelint.config.cjs` | Linter-Regeln für JavaScript und CSS |
 | `.github/workflows/check.yml` | Prüfung bei jedem Pull Request |
