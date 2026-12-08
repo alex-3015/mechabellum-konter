@@ -8,13 +8,14 @@ const PREFIX = Buffer.from('ConfigData/');
 const WANTED = /^ConfigData\/(MechData|TagData|[A-Za-z]*Tech[A-Za-z]*Data)\/(name|description)_\d+$/;
 const align4 = n => Math.ceil(n / 4) * 4;
 
-// Liest die Texte eines Eintrags ab Position p; null, wenn eine Länge unplausibel ist
+// Liest die Texte eines Eintrags ab Position p; null, wenn eine Länge unplausibel ist oder über das Dateiende reicht
 function readValues(buf, start, count) {
   const vals = {};
   let p = start;
   for (let i = 0; i < count; i++) {
+    if (p + 4 > buf.length) return null;
     const len = buf.readInt32LE(p);
-    if (len < 0 || len > 4000) return null;
+    if (len < 0 || len > 4000 || p + 4 + len > buf.length) return null;
     vals[LANGS[i]] = buf.toString('utf8', p + 4, p + 4 + len);
     p = align4(p + 4 + len);
   }
@@ -27,8 +28,8 @@ function parse(buf) {
   while (pos !== -1) {
     const klen = buf.readInt32LE(pos - 4);
     const key = klen >= 12 && klen <= 120 ? buf.toString('utf8', pos, pos + klen) : '';
-    if (WANTED.test(key)) {
-      const p = align4(pos + klen);
+    const p = align4(pos + klen);
+    if (WANTED.test(key) && p + 8 <= buf.length) {
       const count = buf.readInt32LE(p + 4);
       const vals = count === LANGS.length ? readValues(buf, p + 8, count) : null;
       const k = key.replace('ConfigData/', '');
