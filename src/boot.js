@@ -1,16 +1,24 @@
-  // Farbschema, Größe, Farben und Seitenleiste vor dem ersten Zeichnen setzen (Standard: dunkel), damit nichts aufblitzt
-  (function () {
-    var t = 'dark', s = 'normal', cb = '0', sb = 'on';
-    try {
-      t = localStorage.getItem('mbk.theme') === 'light' ? 'light' : 'dark';
-      s = localStorage.getItem('mbk.size') === 'large' ? 'large' : 'normal';
-      cb = localStorage.getItem('mbk.cb');
-      cb = cb === '1' || cb === '2' ? cb : '0';
-      sb = localStorage.getItem('mbk.sidebar') === 'off' ? 'off' : 'on';
-    } catch (e) {}
-    var r = document.documentElement;
-    r.setAttribute('data-mbk-theme', t);
-    r.setAttribute('data-mbk-size', s);
-    r.setAttribute('data-mbk-cb', cb);
-    r.setAttribute('data-mbk-sidebar', sb);
-  })();
+// Farbschema, Größe, Farben und Seitenleiste vor dem ersten Zeichnen setzen (Standard: dunkel), damit nichts aufblitzt.
+// Im Browser läuft die Funktion sofort; in Node (Tests) wird sie exportiert und mit einem Fenster aufgerufen.
+(function (factory) {
+  if (typeof module === 'object' && module.exports) module.exports = factory;
+  else factory(window);
+})(function boot(win) {
+  'use strict';
+  let theme = 'dark', size = 'normal', cb = '0', sidebar = 'on';
+  try {
+    const ls = win.localStorage;
+    theme = ls.getItem('mbk.theme') === 'light' ? 'light' : 'dark';
+    size = ls.getItem('mbk.size') === 'large' ? 'large' : 'normal';
+    cb = ls.getItem('mbk.cb');
+    cb = cb === '1' || cb === '2' ? cb : '0';
+    sidebar = ls.getItem('mbk.sidebar') === 'off' ? 'off' : 'on';
+  } catch {
+    // Speicher nicht verfügbar (z. B. privater Modus): Standardwerte bleiben
+  }
+  const root = win.document.documentElement;
+  root.setAttribute('data-mbk-theme', theme);
+  root.setAttribute('data-mbk-size', size);
+  root.setAttribute('data-mbk-cb', cb);
+  root.setAttribute('data-mbk-sidebar', sidebar);
+});
