@@ -1,6 +1,6 @@
 {
- "patch": "2.0.0.4",
- "patchDate": "2026-10-14",
+ "patch": "2.1.0.3",
+ "patchDate": "2026-12-03",
  "sources": [
   "https://mbwiki.dreamhaven.com/units/",
   "https://mbwiki.dreamhaven.com/updates/",
@@ -19,7 +19,11 @@
   "https://mechabellumwiki.wiki/updates/mechabellum-2-0-update",
   "https://pressreleases.triplepointpr.com/2026/06/09/dreamhaven-and-game-river-launch-mechabellum-season-8-on-steam-and-the-epic-games-store/",
   "https://progameguides.com/mechabellum/all-mechabellum-unit-counters-list/",
-  "https://gameplay.tips/guides/mechabellum-list-of-counter-units.html"
+  "https://gameplay.tips/guides/mechabellum-list-of-counter-units.html",
+  "https://patchbot.io/games/mechabellum/articles/1911-update-2005",
+  "https://patchbot.io/games/mechabellum/articles/2230-update-21",
+  "https://steamdb.info/patchnotes/26234214/",
+  "https://steamcommunity.com/app/669330"
  ],
  "units": [
   {

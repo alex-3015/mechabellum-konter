@@ -6,7 +6,7 @@
 
 Cheat-Sheet für Mechabellum für den zweiten Monitor: Einheit anklicken (oder mit der Maus darüberfahren) und sofort sehen, was sie kontert und wovon sie gekontert wird.
 
-Stand: Patch 2.0.0.4 (14.10.2026), 34 Einheiten, 11 Sprachen.
+Stand: Patch 2.1.0.3 (03.12.2026), 34 Einheiten, 11 Sprachen.
 
 **Online:** https://alex-3015.github.io/mechabellum-konter/
 
