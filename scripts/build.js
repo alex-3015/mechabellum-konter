@@ -49,7 +49,11 @@ const i18n = { languages: res.languages, strings };
 
 // "<" maskieren, damit kein "</script>" im eingebetteten JSON landet
 const safe = s => s.replace(/</g, '\\u003c');
+const src = f => fs.readFileSync(R('src', f), 'utf8').replace(/\n$/, '');
 const html = fs.readFileSync(R('src', 'template.html'), 'utf8')
+  .replace('/*__BOOT__*/', () => src('boot.js'))
+  .replace('/*__STYLES__*/', () => src('styles.css'))
+  .replace('/*__APP__*/', () => src('app.js'))
   .replace('/*__UNIT_DATA__*/', () => safe(JSON.stringify(data)))
   .replace('/*__ICON_DATA__*/', () => safe(fs.readFileSync(R('data', 'icons.json'), 'utf8')))
   .replace('/*__TECH_DATA__*/', () => safe(fs.readFileSync(R('data', 'techs.page.json'), 'utf8')))
