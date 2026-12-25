@@ -475,7 +475,7 @@
  "tech.raiden_chain.effect": "Błyskawice przeskakują na kolejnych wrogów. Pomaga na roje, siła efektu jest nieznana.",
  "tech.raiden_chain.weaken.fang.raiden": "błyskawica łańcuchowa trafia naraz wiele jednostek {u:fang}",
  "tech.raiden_chain.weaken.wasp.raiden": "błyskawica łańcuchowa trafia naraz wiele jednostek {u:wasp}",
- "tech.centurion_melee.effect": "Po opróżnieniu magazynka przechodzi do walki wręcz z obrażeniami od rozprysku. Pomaga na roje naziemne.",
+ "tech.centurion_melee.effect": "Po opróżnieniu magazynka przechodzi do walki wręcz z obrażeniami od rozprysku. Pomaga na roje naziemne. Ograniczenie leczenia zmniejsza też leczenie podczas zmiany trybu.",
  "tech.centurion_melee.weaken.crawler.centurion": "splash w zwarciu na rój",
  "tech.centurion_melee.weaken.fang.centurion": "splash w zwarciu na rój"
 }

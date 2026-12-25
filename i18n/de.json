@@ -475,7 +475,7 @@
  "tech.raiden_chain.effect": "Blitze springen auf weitere Gegner über. Hilft gegen Schwärme, die Stärke ist unbekannt.",
  "tech.raiden_chain.weaken.fang.raiden": "Kettenblitz trifft viele {u:fang} auf einmal",
  "tech.raiden_chain.weaken.wasp.raiden": "Kettenblitz trifft viele {u:wasp} auf einmal",
- "tech.centurion_melee.effect": "Wechselt nach leerem Magazin in den Nahkampf mit Flächenschaden. Hilft gegen Schwärme am Boden.",
+ "tech.centurion_melee.effect": "Wechselt nach leerem Magazin in den Nahkampf mit Flächenschaden. Hilft gegen Schwärme am Boden. Heilungshemmung reduziert auch die Heilung beim Wechsel.",
  "tech.centurion_melee.weaken.crawler.centurion": "Nahkampf-Splash gegen Schwarm",
  "tech.centurion_melee.weaken.fang.centurion": "Nahkampf-Splash gegen Schwarm"
 }

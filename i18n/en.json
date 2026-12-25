@@ -475,7 +475,7 @@
  "tech.raiden_chain.effect": "Lightning bolts jump to other enemies. Helps against swarms; how much is unknown.",
  "tech.raiden_chain.weaken.fang.raiden": "chain lightning hits many {u:fang} units at once",
  "tech.raiden_chain.weaken.wasp.raiden": "chain lightning hits many {u:wasp} units at once",
- "tech.centurion_melee.effect": "Switches to melee with splash damage once its magazine is empty. Helps against ground swarms.",
+ "tech.centurion_melee.effect": "Switches to melee with splash damage once its magazine is empty. Helps against ground swarms. Healing reduction also reduces the healing when switching modes.",
  "tech.centurion_melee.weaken.crawler.centurion": "melee splash vs. swarms",
  "tech.centurion_melee.weaken.fang.centurion": "melee splash vs. swarms"
 }
