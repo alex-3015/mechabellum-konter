@@ -475,7 +475,7 @@
  "tech.raiden_chain.effect": "Les éclairs rebondissent sur d'autres ennemis. Aide contre les essaims, efficacité inconnue.",
  "tech.raiden_chain.weaken.fang.raiden": "{u:fang} : l'éclair en chaîne en touche beaucoup d'un coup",
  "tech.raiden_chain.weaken.wasp.raiden": "{u:wasp} : l'éclair en chaîne en touche beaucoup d'un coup",
- "tech.centurion_melee.effect": "Passe en mêlée avec AOE une fois le chargeur vide. Aide contre les essaims au sol.",
+ "tech.centurion_melee.effect": "Passe en mêlée avec AOE une fois le chargeur vide. Aide contre les essaims au sol. La réduction des soins s’applique aussi aux soins lors du changement de mode.",
  "tech.centurion_melee.weaken.crawler.centurion": "AOE de mêlée contre l'essaim",
  "tech.centurion_melee.weaken.fang.centurion": "AOE de mêlée contre l'essaim"
 }

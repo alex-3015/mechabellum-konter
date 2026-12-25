@@ -94,15 +94,15 @@
   "AdvancedEnergyShieldIntensifyTechData/description_48400103": {
    "en": "While the shield is active, Death Knell and friendly units within the shield gain {0} range.",
    "zh-CN": "护盾存在时，丧钟及护盾内的友方单位射程增加{0}。",
-   "ru": "Пока щит активен, дальность действия «Колена смерти» и дружественных отрядов, находящихся под щитом, составляет {0}.",
-   "fr": "Lorsque le bouclier est actif, Death Knell et les unités alliées situées à l'intérieur du bouclier gagnent {0} de portée.",
-   "de": "Solange der Schild aktiv ist, gewinnen Death Knell und verbündete Einheiten innerhalb des Schildes an Reichweite um {0}.",
-   "es": "Mientras el escudo esté activo, Death Knell y las unidades aliadas que estén dentro del escudo ganan {0} alcance.",
-   "ko": "보호막이 활성화되어 있는 동안 죽음의 전조 및 보호막 내 아군 유닛의 사정거리가 {0} 증가합니다.",
-   "ja": "シールドが有効な間、デスネルとシールド内の味方ユニットの射程は {0} になります。",
+   "ru": "Пока щит активен, дальность действия Предвестия смерти и дружественных отрядов, находящихся под щитом, увеличивается на {0}.",
+   "fr": "Lorsque le bouclier est actif, Glas et les unités alliées situées à l'intérieur du bouclier gagnent {0} de portée.",
+   "de": "Solange der Schild aktiv ist, gewinnen Totenglocke und verbündete Einheiten innerhalb des Schildes {0} Reichweite.",
+   "es": "Mientras el escudo esté activo, Toque de difuntos y las unidades aliadas dentro del escudo ganan {0} de alcance.",
+   "ko": "보호막이 활성화되어 있는 동안 죽음의 종소리 및 보호막 내 아군 유닛의 사거리가 {0} 증가합니다.",
+   "ja": "シールドが有効な間、デスネルとシールド内の味方ユニットの射程が{0}増加する。",
    "zh-TW": "護盾存在時，喪鐘及護盾內的友方單位射程增加{0}。",
-   "es-419": "Mientras el escudo esté activo, Death Knell y las unidades aliadas que estén dentro del escudo ganan {0} alcance.",
-   "pl": "Gdy tarcza jest aktywna, Knell Śmierci i przyjazne jednostki znajdujące się w tarczy zyskują zasięg {0}."
+   "es-419": "Mientras el escudo esté activo, Redoble Mortal y las unidades aliadas dentro del escudo ganan {0} de alcance.",
+   "pl": "Gdy tarcza jest aktywna, Dzwon Śmierci i przyjazne jednostki znajdujące się w tarczy zyskują {0} zasięgu."
   },
   "AdvancedEnergyShieldIntensifyTechData/description_48400104": {
    "en": "After being destroyed, the shield reboots in {0} seconds.",
@@ -146,15 +146,15 @@
   "AdvancedEnergyShieldIntensifyTechData/description_48520303": {
    "en": "While the shield is active, Death Knell and friendly units within the shield gain {0} range.",
    "zh-CN": "护盾存在时，丧钟及护盾内的友方单位射程增加{0}。",
-   "ru": "Пока щит активен, дальность действия «Колена смерти» и дружественных отрядов, находящихся под щитом, составляет {0}.",
-   "fr": "Lorsque le bouclier est actif, Death Knell et les unités alliées situées à l'intérieur du bouclier gagnent {0} de portée.",
-   "de": "Solange der Schild aktiv ist, gewinnen Death Knell und verbündete Einheiten innerhalb des Schildes an Reichweite um {0}.",
-   "es": "Mientras el escudo esté activo, Death Knell y las unidades aliadas que estén dentro del escudo ganan {0} alcance.",
-   "ko": "보호막이 활성화되어 있는 동안 죽음의 전조 및 보호막 내 아군 유닛의 사정거리가 {0} 증가합니다.",
-   "ja": "シールドが有効な間、デスネルとシールド内の味方ユニットの射程は {0} になります。",
+   "ru": "Пока щит активен, дальность действия Предвестия смерти и дружественных отрядов, находящихся под щитом, увеличивается на {0}.",
+   "fr": "Lorsque le bouclier est actif, Glas et les unités alliées situées à l'intérieur du bouclier gagnent {0} de portée.",
+   "de": "Solange der Schild aktiv ist, gewinnen Totenglocke und verbündete Einheiten innerhalb des Schildes {0} Reichweite.",
+   "es": "Mientras el escudo esté activo, Toque de difuntos y las unidades aliadas dentro del escudo ganan {0} de alcance.",
+   "ko": "보호막이 활성화되어 있는 동안 죽음의 종소리 및 보호막 내 아군 유닛의 사거리가 {0} 증가합니다.",
+   "ja": "シールドが有効な間、デスネルとシールド内の味方ユニットの射程が{0}増加する。",
    "zh-TW": "護盾存在時，喪鐘及護盾內的友方單位射程增加{0}。",
-   "es-419": "Mientras el escudo esté activo, Death Knell y las unidades aliadas que estén dentro del escudo ganan {0} alcance.",
-   "pl": "Gdy tarcza jest aktywna, Knell Śmierci i przyjazne jednostki znajdujące się w tarczy zyskują zasięg {0}."
+   "es-419": "Mientras el escudo esté activo, Redoble Mortal y las unidades aliadas dentro del escudo ganan {0} de alcance.",
+   "pl": "Gdy tarcza jest aktywna, Dzwon Śmierci i przyjazne jednostki znajdujące się w tarczy zyskują {0} zasięgu."
   },
   "AdvancedEnergyShieldIntensifyTechData/description_48520304": {
    "en": "After being destroyed, the shield reboots in {0} seconds.",
@@ -367,15 +367,15 @@
   "AdvancedEnergyShieldTechData/description_10400101": {
    "en": "Deploys a shield dome with a {0} radius around Death Knell. Shield HP increases by {1} per unit Rank increased.",
    "zh-CN": "在丧钟周围展开一个半径{0}的护盾。护盾生命值随单位等级提升，每级增加{1}点。",
-   "ru": "Разворачивает щитовой купол радиусом {0} вокруг Колена Смерти. Запас здоровья щита увеличивается на {1} за каждое повышение ранга юнита.",
-   "fr": "Déploie un dôme bouclier d'un rayon de {0} autour de Death Knell. Les PV de bouclier augmentent de {1} par unité. Rang augmenté.",
-   "de": "Platziert eine Schildkuppel mit einem Radius von {0} um Death Knell. Die HP des Schildes erhöhen sich um {1} pro erhöhtem Einheitenrang.",
-   "es": "Despliega una cúpula de escudo con un radio {0} alrededor de Death Knell. Los puntos de vida del escudo aumentan en {1} por unidad de rango aumentada.",
-   "ko": "데스 넬 주변에 반경이 {0} 인 실드 돔을 설치합니다.유닛당 보호막 HP가 {1} 씩 증가합니다. 랭크가 상승합니다.",
+   "ru": "Разворачивает щитовой купол радиусом {0} вокруг Предвестия смерти. Запас ОЗ щита увеличивается на {1} за каждое повышение ранга юнита.",
+   "fr": "Déploie un dôme bouclier d'un rayon de {0} autour de Glas. Les PV du bouclier augmentent de {1} par rang d'unité gagné.",
+   "de": "Platziert eine Schildkuppel mit einem Radius von {0} um Totenglocke. Die TP des Schildes erhöhen sich um {1} pro erhöhtem Einheitenrang.",
+   "es": "Despliega una cúpula de escudo con un radio de {0} alrededor de Toque de difuntos. Los PV del escudo aumentan en {1} por cada rango aumentado de la unidad.",
+   "ko": "죽음의 종소리 주변에 반경 {0}의 보호막 돔을 전개합니다. 보호막 HP는 유닛 등급이 오를 때마다 {1}씩 증가합니다.",
    "ja": "デスネルの周囲に半径 {0} のシールドドームを展開します。シールドHPは、ユニットランクが上がるごとに {1} ずつ増加します。",
    "zh-TW": "在喪鐘周圍展開一個半徑{0}的護盾。護盾生命值隨單位等級提升，每級增加{1}點。",
-   "es-419": "Despliega una cúpula de escudo con un radio {0} alrededor de Death Knell. Los puntos de vida del escudo aumentan en {1} por unidad de rango aumentada.",
-   "pl": "Rozmieszcza kopułę tarczową o promieniu {0} wokół Śmierci. HP tarczy wzrasta o {1} na jednostkę Zwiększono pozycję."
+   "es-419": "Despliega una cúpula de escudo con un radio de {0} alrededor de Redoble Mortal. Los PV del escudo aumentan en {1} por cada rango aumentado de la unidad.",
+   "pl": "Rozmieszcza kopułę tarczową o promieniu {0} wokół Dzwonu Śmierci. PW tarczy wzrasta o {1} za każdą zwiększoną rangę jednostki."
   },
   "AdvancedEnergyShieldTechData/description_105001": {
    "en": "Generates a Shield Dome that protects all allies within it. Shield HP increases by {0} per unit Rank increased",
@@ -458,15 +458,15 @@
   "AdvancedEnergyShieldTechData/description_10520301": {
    "en": "Deploys a shield dome with a {0} radius around Death Knell. Shield HP increases by {1} per unit Rank increased.",
    "zh-CN": "在丧钟周围展开一个半径{0}的护盾。护盾生命值随单位等级提升，每级增加{1}点。",
-   "ru": "Разворачивает щитовой купол радиусом {0} вокруг Колена Смерти. Запас здоровья щита увеличивается на {1} за каждое повышение ранга юнита.",
-   "fr": "Déploie un dôme bouclier d'un rayon de {0} autour de Death Knell. Les PV de bouclier augmentent de {1} par unité. Rang augmenté.",
-   "de": "Platziert eine Schildkuppel mit einem Radius von {0} um Death Knell. Die HP des Schildes erhöhen sich um {1} pro erhöhtem Einheitenrang.",
-   "es": "Despliega una cúpula de escudo con un radio {0} alrededor de Death Knell. Los puntos de vida del escudo aumentan en {1} por unidad de rango aumentada.",
-   "ko": "데스 넬 주변에 반경이 {0} 인 실드 돔을 설치합니다.유닛당 보호막 HP가 {1} 씩 증가합니다. 랭크가 상승합니다.",
+   "ru": "Разворачивает щитовой купол радиусом {0} вокруг Предвестия смерти. Запас ОЗ щита увеличивается на {1} за каждое повышение ранга юнита.",
+   "fr": "Déploie un dôme bouclier d'un rayon de {0} autour de Glas. Les PV du bouclier augmentent de {1} par rang d'unité gagné.",
+   "de": "Platziert eine Schildkuppel mit einem Radius von {0} um Totenglocke. Die TP des Schildes erhöhen sich um {1} pro erhöhtem Einheitenrang.",
+   "es": "Despliega una cúpula de escudo con un radio de {0} alrededor de Toque de difuntos. Los PV del escudo aumentan en {1} por cada rango aumentado de la unidad.",
+   "ko": "죽음의 종소리 주변에 반경 {0}의 보호막 돔을 전개합니다. 보호막 HP는 유닛 등급이 오를 때마다 {1}씩 증가합니다.",
    "ja": "デスネルの周囲に半径 {0} のシールドドームを展開します。シールドHPは、ユニットランクが上がるごとに {1} ずつ増加します。",
    "zh-TW": "在喪鐘周圍展開一個半徑{0}的護盾。護盾生命值隨單位等級提升，每級增加{1}點。",
-   "es-419": "Despliega una cúpula de escudo con un radio {0} alrededor de Death Knell. Los puntos de vida del escudo aumentan en {1} por unidad de rango aumentada.",
-   "pl": "Rozmieszcza kopułę tarczową o promieniu {0} wokół Śmierci. HP tarczy wzrasta o {1} na jednostkę Zwiększono pozycję."
+   "es-419": "Despliega una cúpula de escudo con un radio de {0} alrededor de Redoble Mortal. Los PV del escudo aumentan en {1} por cada rango aumentado de la unidad.",
+   "pl": "Rozmieszcza kopułę tarczową o promieniu {0} wokół Dzwonu Śmierci. PW tarczy wzrasta o {1} za każdą zwiększoną rangę jednostki."
   },
   "AdvancedEnergyShieldTechData/description_1054": {
    "en": "Generates a Shield Dome that protects all allies within it. Shield HP increases by {0} per unit Rank increased",
@@ -839,7 +839,7 @@
    "fr": "Augmente l'ATK de {0}% et permet à Ver de sable d'attaquer les cibles aériennes.",
    "de": "Erhöht ANG um {0}% und ermöglicht Sandwurm, Luftziele anzugreifen.",
    "es": "Aumenta el ATK en {0}% y permite a Gusano de arena atacar objetivos aéreos.",
-   "ko": "공격력을 {0}% 증가시키고 샌드웜이(가) 공중 대상을 공격할 수 있게 합니다.",
+   "ko": "공격력을 {0}% 증가시키고 샌드웜이 공중 대상을 공격할 수 있게 합니다.",
    "ja": "攻撃力を{0}%上昇させ、サンドワームが空中のターゲットを攻撃できるようにする。",
    "zh-TW": "攻擊力增加{0}%，使沙蟲可以攻擊空中目標。",
    "es-419": "Aumenta el ATK en {0}% y permite que Gusano de Arena ataque objetivos aéreos.",
@@ -891,7 +891,7 @@
    "fr": "Augmente l'ATK de {0}% et permet à Ver de sable d'attaquer les cibles aériennes.",
    "de": "Erhöht ANG um {0}% und ermöglicht Sandwurm, Luftziele anzugreifen.",
    "es": "Aumenta el ATK en {0}% y permite a Gusano de arena atacar objetivos aéreos.",
-   "ko": "공격력을 {0}% 증가시키고 샌드웜이(가) 공중 대상을 공격할 수 있게 합니다.",
+   "ko": "공격력을 {0}% 증가시키고 샌드웜이 공중 대상을 공격할 수 있게 합니다.",
    "ja": "攻撃力を{0}%上昇させ、サンドワームが空中のターゲットを攻撃できるようにする。",
    "zh-TW": "攻擊力增加{0}%，使沙蟲可以攻擊空中目標。",
    "es-419": "Aumenta el ATK en {0}% y permite que Gusano de Arena ataque objetivos aéreos.",
@@ -4047,14 +4047,14 @@
    "en": "Increases Hound's attack interval by {1} seconds. During battle, Hound's ATK increases by {0}% per second. This bonus resets after attacking.",
    "zh-CN": "猎犬的攻击间隔增加{1}秒。战斗开始后，猎犬的攻击力每秒增加{0}%，猎犬攻击后重置攻击力。",
    "ru": "Увеличивает интервал атаки Гончей на {1} секунд. Во время боя атака Гончей увеличивается на {0}% в секунду. Этот бонус обнуляется после атаки.",
-   "fr": "Augmente l'intervalle d'attaque de Hound de {1} secondes. Pendant le combat, l'ATK de Hound augmente de {0} % par seconde. Ce bonus est réinitialisé après une attaque.",
-   "de": "Erhöht das Angriffsintervall von Hound um {1} Sekunden. Während eines Gefechts erhöhen sich die ATK von Hound um {0}% pro Sekunde. Dieser Bonus wird nach einem Angriff zurückgesetzt.",
-   "es": "Aumenta el intervalo de ataque del Sabueso en {1} segundos. Durante la batalla, el ATQ de Hound aumenta un {0}% por segundo. Esta bonificación se restablece después de atacar.",
-   "ko": "하운드의 공격 간격이 {1} 초 증가합니다.전투 중 하운드의 공격력은 초당 {0}% 증가합니다.이 보너스는 공격 후 초기화됩니다.",
+   "fr": "Augmente l'intervalle d'attaque du Chien de {1} secondes. Pendant le combat, l'ATT du Chien augmente de {0} % par seconde. Ce bonus est réinitialisé après une attaque.",
+   "de": "Erhöht das Angriffsintervall von Jagdhund um {1} Sekunden. Während eines Gefechts erhöht sich der ANG von Jagdhund um {0} % pro Sekunde. Dieser Bonus wird nach einem Angriff zurückgesetzt.",
+   "es": "Aumenta el intervalo de ataque del Sabueso en {1} segundos. Durante la batalla, el ATQ del Sabueso aumenta un {0}% por segundo. Esta bonificación se restablece después de atacar.",
+   "ko": "하운드의 공격 간격이 {1}초 증가합니다. 전투 중 하운드의 공격력은 초당 {0}% 증가합니다. 이 보너스는 공격 후 초기화됩니다.",
    "ja": "ハウンドの攻撃間隔を {1} 秒増加させます。戦闘中、ハウンドの攻撃力は毎秒 {0} %ずつ増加します。このボーナスは攻撃後にリセットされます。",
    "zh-TW": "獵犬的攻擊間隔增加{1}秒。戰鬥開始後，獵犬的攻擊力每秒增加{0}%，獵犬攻擊後重置攻擊力。",
-   "es-419": "Aumenta el intervalo de ataque del Sabueso en {1} segundos. Durante la batalla, el ATQ de Hound aumenta un {0}% por segundo. Esta bonificación se restablece después de atacar.",
-   "pl": "Zwiększa interwał ataku psa o {1} sekund. Podczas bitwy ATK Hounda wzrasta o {0}% na sekundę. Ten bonus resetuje się po ataku."
+   "es-419": "Aumenta el intervalo de ataque del Sabueso en {1} segundos. Durante la batalla, el ATQ del Sabueso aumenta un {0}% por segundo. Esta bonificación se restablece después de atacar.",
+   "pl": "Zwiększa interwał ataku Psa o {1} sekund. Podczas bitwy ATK Psa wzrasta o {0}% na sekundę. Ten bonus resetuje się po ataku."
   },
   "BuffTechnologyData/description_18085005": {
    "en": "Rhino's HP increases by {0}% and ATK by {1}% per second during battle.",
@@ -4086,40 +4086,40 @@
    "en": "Increases Hound's attack interval by {1} seconds. During battle, Hound's ATK increases by {0}% per second. This bonus resets after attacking.",
    "zh-CN": "猎犬的攻击间隔增加{1}秒。战斗开始后，猎犬的攻击力每秒增加{0}%，猎犬攻击后重置攻击力。",
    "ru": "Увеличивает интервал атаки Гончей на {1} секунд. Во время боя атака Гончей увеличивается на {0}% в секунду. Этот бонус обнуляется после атаки.",
-   "fr": "Augmente l'intervalle d'attaque de Hound de {1} secondes. Pendant le combat, l'ATK de Hound augmente de {0} % par seconde. Ce bonus est réinitialisé après une attaque.",
-   "de": "Erhöht das Angriffsintervall von Hound um {1} Sekunden. Während eines Gefechts erhöhen sich die ATK von Hound um {0}% pro Sekunde. Dieser Bonus wird nach einem Angriff zurückgesetzt.",
-   "es": "Aumenta el intervalo de ataque del Sabueso en {1} segundos. Durante la batalla, el ATQ de Hound aumenta un {0}% por segundo. Esta bonificación se restablece después de atacar.",
-   "ko": "하운드의 공격 간격이 {1} 초 증가합니다.전투 중 하운드의 공격력은 초당 {0}% 증가합니다.이 보너스는 공격 후 초기화됩니다.",
+   "fr": "Augmente l'intervalle d'attaque du Chien de {1} secondes. Pendant le combat, l'ATT du Chien augmente de {0} % par seconde. Ce bonus est réinitialisé après une attaque.",
+   "de": "Erhöht das Angriffsintervall von Jagdhund um {1} Sekunden. Während eines Gefechts erhöht sich der ANG von Jagdhund um {0} % pro Sekunde. Dieser Bonus wird nach einem Angriff zurückgesetzt.",
+   "es": "Aumenta el intervalo de ataque del Sabueso en {1} segundos. Durante la batalla, el ATQ del Sabueso aumenta un {0}% por segundo. Esta bonificación se restablece después de atacar.",
+   "ko": "하운드의 공격 간격이 {1}초 증가합니다. 전투 중 하운드의 공격력은 초당 {0}% 증가합니다. 이 보너스는 공격 후 초기화됩니다.",
    "ja": "ハウンドの攻撃間隔を {1} 秒増加させます。戦闘中、ハウンドの攻撃力は毎秒 {0} %ずつ増加します。このボーナスは攻撃後にリセットされます。",
    "zh-TW": "獵犬的攻擊間隔增加{1}秒。戰鬥開始後，獵犬的攻擊力每秒增加{0}%，獵犬攻擊後重置攻擊力。",
-   "es-419": "Aumenta el intervalo de ataque del Sabueso en {1} segundos. Durante la batalla, el ATQ de Hound aumenta un {0}% por segundo. Esta bonificación se restablece después de atacar.",
-   "pl": "Zwiększa interwał ataku psa o {1} sekund. Podczas bitwy ATK Hounda wzrasta o {0}% na sekundę. Ten bonus resetuje się po ataku."
+   "es-419": "Aumenta el intervalo de ataque del Sabueso en {1} segundos. Durante la batalla, el ATQ del Sabueso aumenta un {0}% por segundo. Esta bonificación se restablece después de atacar.",
+   "pl": "Zwiększa interwał ataku Psa o {1} sekund. Podczas bitwy ATK Psa wzrasta o {0}% na sekundę. Ten bonus resetuje się po ataku."
   },
   "BuffTechnologyData/description_180931": {
    "en": "Increases Vortex's range by {2}m. Increases ATK of friendly ground units within {0}m by {1}% (does not stack or affect Vortex).",
    "zh-CN": "磁暴射程增加{2}米。使{0}米内地面友军单位的攻击力提升{1}%（效果不可叠加，且对磁暴无效）。",
-   "ru": "Увеличивает дальность Вихря на {2}. Повышает АТК союзных наземных юнитов в радиусе {0} м на {1}% (не суммируется и не действует на Вихрь).",
-   "fr": "Augmente la portée de Vortex de {2}. Augmente l'ATT des unités alliées au sol dans un rayon de {0} m de {1} % (ne se cumule pas et n'affecte pas Vortex).",
-   "de": "Erhöht die Reichweite von Wirbel um {2}. Erhöht den ANG verbündeter Bodeneinheiten innerhalb von {0} m um {1} % (nicht stapelbar und wirkt nicht auf Wirbel).",
-   "es": "Aumenta el alcance de Vórtice en {2}. Aumenta un {1} % el ATQ de las unidades aliadas terrestres en un radio de {0} m (no se acumula y no afecta a Vórtice).",
-   "ko": "볼텍스의 사거리가 {2} 증가합니다. {0}m 내 아군 지상 유닛의 공격력을 {1}% 증가시킵니다. (중첩되지 않으며 볼텍스에는 적용되지 않음)",
-   "ja": "ボルテックスの射程が{2}増加する。{0}m以内の地上の味方ユニットの攻撃力が{1}%増加する（スタックせず、ボルテックスには無効）。",
+   "ru": "Увеличивает дальность Вихря на {2} м. Повышает АТК союзных наземных юнитов в радиусе {0} м на {1}% (не суммируется и не действует на Вихрь).",
+   "fr": "Augmente la portée de Vortex de {2} m. Augmente l'ATT des unités alliées au sol dans un rayon de {0} m de {1} % (ne se cumule pas et n'affecte pas Vortex).",
+   "de": "Erhöht die Reichweite von Wirbel um {2} m. Erhöht den ANG verbündeter Bodeneinheiten innerhalb von {0} m um {1} % (nicht stapelbar und wirkt nicht auf Wirbel).",
+   "es": "Aumenta el alcance de Vórtice en {2} m. Aumenta un {1} % el ATQ de las unidades aliadas terrestres en un radio de {0} m (no se acumula y no afecta a Vórtice).",
+   "ko": "볼텍스의 사거리가 {2}m 증가합니다. {0}m 내 아군 지상 유닛의 공격력을 {1}% 증가시킵니다. (중첩되지 않으며 볼텍스에는 적용되지 않음)",
+   "ja": "ボルテックスの射程が{2}m増加する。{0}m以内の地上の味方ユニットの攻撃力が{1}%増加する（スタックせず、ボルテックスには無効）。",
    "zh-TW": "磁暴射程增加{2}米。使{0}米內地面友軍單位的攻擊力提升{1}%（效果不可疊加，且對磁暴無效）。",
-   "es-419": "Aumenta el alcance de Vórtice en {2}. Aumenta un {1} % el ATQ de las unidades aliadas terrestres en un radio de {0} m (no se acumula y no afecta a Vórtice).",
-   "pl": "Zwiększa zasięg Wiru o {2}. Zwiększa ATK sojuszniczych jednostek naziemnych w promieniu {0} m o {1}% (nie kumuluje się i nie działa na Wir)."
+   "es-419": "Aumenta el alcance de Vórtice en {2} m. Aumenta un {1} % el ATQ de las unidades aliadas terrestres en un radio de {0} m (no se acumula y no afecta a Vórtice).",
+   "pl": "Zwiększa zasięg Wiru o {2} m. Zwiększa ATK sojuszniczych jednostek naziemnych w promieniu {0} m o {1}% (nie kumuluje się i nie działa na Wir)."
   },
   "BuffTechnologyData/description_18095031": {
    "en": "Increases Vortex's range by {2}m. Increases ATK of friendly ground units within {0}m by {1}% (does not stack or affect Vortex).",
    "zh-CN": "磁暴射程增加{2}米。使{0}米内地面友军单位的攻击力提升{1}%（效果不可叠加，且对磁暴无效）。",
-   "ru": "Увеличивает дальность Вихря на {2}. Повышает АТК союзных наземных юнитов в радиусе {0} м на {1}% (не суммируется и не действует на Вихрь).",
-   "fr": "Augmente la portée de Vortex de {2}. Augmente l'ATT des unités alliées au sol dans un rayon de {0} m de {1} % (ne se cumule pas et n'affecte pas Vortex).",
-   "de": "Erhöht die Reichweite von Wirbel um {2}. Erhöht den ANG verbündeter Bodeneinheiten innerhalb von {0} m um {1} % (nicht stapelbar und wirkt nicht auf Wirbel).",
-   "es": "Aumenta el alcance de Vórtice en {2}. Aumenta un {1} % el ATQ de las unidades aliadas terrestres en un radio de {0} m (no se acumula y no afecta a Vórtice).",
-   "ko": "볼텍스의 사거리가 {2} 증가합니다. {0}m 내 아군 지상 유닛의 공격력을 {1}% 증가시킵니다. (중첩되지 않으며 볼텍스에는 적용되지 않음)",
-   "ja": "ボルテックスの射程が{2}増加する。{0}m以内の地上の味方ユニットの攻撃力が{1}%増加する（スタックせず、ボルテックスには無効）。",
+   "ru": "Увеличивает дальность Вихря на {2} м. Повышает АТК союзных наземных юнитов в радиусе {0} м на {1}% (не суммируется и не действует на Вихрь).",
+   "fr": "Augmente la portée de Vortex de {2} m. Augmente l'ATT des unités alliées au sol dans un rayon de {0} m de {1} % (ne se cumule pas et n'affecte pas Vortex).",
+   "de": "Erhöht die Reichweite von Wirbel um {2} m. Erhöht den ANG verbündeter Bodeneinheiten innerhalb von {0} m um {1} % (nicht stapelbar und wirkt nicht auf Wirbel).",
+   "es": "Aumenta el alcance de Vórtice en {2} m. Aumenta un {1} % el ATQ de las unidades aliadas terrestres en un radio de {0} m (no se acumula y no afecta a Vórtice).",
+   "ko": "볼텍스의 사거리가 {2}m 증가합니다. {0}m 내 아군 지상 유닛의 공격력을 {1}% 증가시킵니다. (중첩되지 않으며 볼텍스에는 적용되지 않음)",
+   "ja": "ボルテックスの射程が{2}m増加する。{0}m以内の地上の味方ユニットの攻撃力が{1}%増加する（スタックせず、ボルテックスには無効）。",
    "zh-TW": "磁暴射程增加{2}米。使{0}米內地面友軍單位的攻擊力提升{1}%（效果不可疊加，且對磁暴無效）。",
-   "es-419": "Aumenta el alcance de Vórtice en {2}. Aumenta un {1} % el ATQ de las unidades aliadas terrestres en un radio de {0} m (no se acumula y no afecta a Vórtice).",
-   "pl": "Zwiększa zasięg Wiru o {2}. Zwiększa ATK sojuszniczych jednostek naziemnych w promieniu {0} m o {1}% (nie kumuluje się i nie działa na Wir)."
+   "es-419": "Aumenta el alcance de Vórtice en {2} m. Aumenta un {1} % el ATQ de las unidades aliadas terrestres en un radio de {0} m (no se acumula y no afecta a Vórtice).",
+   "pl": "Zwiększa zasięg Wiru o {2} m. Zwiększa ATK sojuszniczych jednostek naziemnych w promieniu {0} m o {1}% (nie kumuluje się i nie działa na Wir)."
   },
   "BuffTechnologyData/description_181032": {
    "en": "Centurion's basic attack marks its target, and marked units take an additional {0}% damage when attacked.",
@@ -7452,7 +7452,7 @@
   "ExtraWeaponTechnologyData/description_11014": {
    "en": "Decreases Hacker's range by {0}m but allows Hacker to fire {1} Control Beams that each has {2}% of their original control efficiency.",
    "zh-CN": "骇客射程降低{0}米，但是可以同时发射{1}个控制光束，每个光束的控制效率是原来的{2}%",
-   "ru": "Уменьшает радиус атаки Хакера на {0} м, но он может запускать {1} управляющих лучей, а эффективность контроля каждого равна {2} от исходной.",
+   "ru": "Уменьшает радиус атаки Хакера на {0} м, но он может запускать {1} управляющих лучей, а эффективность контроля каждого равна {2}% от исходной.",
    "fr": "La portée du Hacker est réduite de {0} m, mais il peut lancer {1} faisceaux de contrôle à la fois. L'efficacité de contrôle de chaque faisceau est de {2} % de celle d'origine.",
    "de": "Verringert die Reichweite von Hacker um {0} m, ermöglicht es Hacker aber, {1} Kontrollstrahlen abzufeuern, die jeweils über {2} % ihrer ursprünglichen Kontrolleffizienz verfügen.",
    "es": "Reduce el alcance del Hacker en {0} metros, pero permite al Hacker disparar {1} rayos de control con un {2}% de la eficacia de control original.",
@@ -7491,15 +7491,15 @@
   "ExtraWeaponTechnologyData/description_11015201": {
    "en": "Decreases Death Knell's range by {0} but allows Death Knell to fire {1} rays that each deal {2}% of their original damage",
    "zh-CN": "丧钟射程降低{0}米，但是可以发射{1}条射线进行攻击，每条射线造成原来{2}%的伤害。",
-   "ru": "Уменьшает дальность действия Death Knell на {0}, но позволяет Death Knell испускать {1} лучей, каждый из которых наносит {2}% от исходного урона",
-   "fr": "Réduit la portée de Death Knell de {0} mais permet à Death Knell de tirer {1} rayons qui infligent chacun {2} % de leurs dégâts d'origine",
-   "de": "Verringert die Reichweite von Todesknell um {0}, ermöglicht aber Todesknell, {1} Strahlen abzufeuern, die jeweils {2}% ihres ursprünglichen Schadens verursachen",
-   "es": "Reduce el alcance de Death Knell un {0}, pero permite que Death Knell dispare {1} rayos, cada uno de los cuales inflige un {2}% de su daño original",
-   "ko": "죽음의 전조 사거리가 {0} 만큼 감소하지만 죽음의 전조가 {1} 개의 광선을 발사하여 각각 원래 피해의 {2}% 만큼 피해를 줍니다.",
-   "ja": "デス・ネルの射程を {0} 減らしますが、デス・ネルはそれぞれ元のダメージの {2}% のダメージを与える光線を {1} 発射できます",
+   "ru": "Уменьшает дальность действия Предвестия смерти на {0}, но позволяет ему испускать {1} лучей, каждый из которых наносит {2}% от исходного урона.",
+   "fr": "Réduit la portée de Glas de {0}, mais permet à Glas de tirer {1} rayons qui infligent chacun {2} % de leurs dégâts d'origine.",
+   "de": "Verringert die Reichweite von Totenglocke um {0}, ermöglicht aber Totenglocke, {1} Strahlen abzufeuern, die jeweils {2} % ihres ursprünglichen Schadens verursachen.",
+   "es": "Reduce el alcance de Toque de difuntos en {0}, pero le permite disparar {1} rayos que infligen cada uno un {2} % de su daño original.",
+   "ko": "죽음의 종소리의 사거리가 {0} 감소하지만, 각각 원래 피해의 {2}%를 입히는 광선을 {1}개 발사할 수 있습니다.",
+   "ja": "デスネルの射程が{0}減少するが、それぞれ元のダメージの{2}%を与える光線を{1}本発射できるようになる。",
    "zh-TW": "喪鐘射程降低{0}米，但是可以發射{1}條射線進行攻擊，每條射線造成原來{2}%的傷害。",
-   "es-419": "Reduce el alcance de Death Knell un {0}, pero permite que Death Knell dispare {1} rayos, cada uno de los cuales inflige un {2}% de su daño original",
-   "pl": "Zmniejsza zasięg Knela Śmierci o {0}, ale pozwala na wystrzeliwanie promieni {1}, z których każdy zadaje {2}% ich pierwotnych obrażeń"
+   "es-419": "Reduce el alcance de Redoble Mortal en {0}, pero le permite disparar {1} rayos que infligen cada uno un {2}% de su daño original.",
+   "pl": "Zmniejsza zasięg Dzwonu Śmierci o {0}, ale pozwala na wystrzeliwanie {1} promieni, z których każdy zadaje {2}% pierwotnych obrażeń."
   },
   "ExtraWeaponTechnologyData/description_11015202": {
    "en": "Launches a rocket from its arm cannons every {0} seconds. The rocket has a range of {2}, causing {4} damage to enemies within a {3}m radius of the hit point. Damage increases by {4} per unit Rank increased.",
@@ -7543,15 +7543,15 @@
   "ExtraWeaponTechnologyData/description_1102001": {
    "en": "Decreases Death Knell's range by {0} but allows Death Knell to fire {1} rays that each deal {2}% of their original damage",
    "zh-CN": "丧钟射程降低{0}米，但是可以发射{1}条射线进行攻击，每条射线造成原来{2}%的伤害。",
-   "ru": "Уменьшает дальность действия Death Knell на {0}, но позволяет Death Knell испускать {1} лучей, каждый из которых наносит {2}% от исходного урона",
-   "fr": "Réduit la portée de Death Knell de {0} mais permet à Death Knell de tirer {1} rayons qui infligent chacun {2} % de leurs dégâts d'origine",
-   "de": "Verringert die Reichweite von Todesknell um {0}, ermöglicht aber Todesknell, {1} Strahlen abzufeuern, die jeweils {2}% ihres ursprünglichen Schadens verursachen",
-   "es": "Reduce el alcance de Death Knell un {0}, pero permite que Death Knell dispare {1} rayos, cada uno de los cuales inflige un {2}% de su daño original",
-   "ko": "죽음의 전조 사거리가 {0} 만큼 감소하지만 죽음의 전조가 {1} 개의 광선을 발사하여 각각 원래 피해의 {2}% 만큼 피해를 줍니다.",
-   "ja": "デス・ネルの射程を {0} 減らしますが、デス・ネルはそれぞれ元のダメージの {2}% のダメージを与える光線を {1} 発射できます",
+   "ru": "Уменьшает дальность действия Предвестия смерти на {0}, но позволяет ему испускать {1} лучей, каждый из которых наносит {2}% от исходного урона.",
+   "fr": "Réduit la portée de Glas de {0}, mais permet à Glas de tirer {1} rayons qui infligent chacun {2} % de leurs dégâts d'origine.",
+   "de": "Verringert die Reichweite von Totenglocke um {0}, ermöglicht aber Totenglocke, {1} Strahlen abzufeuern, die jeweils {2} % ihres ursprünglichen Schadens verursachen.",
+   "es": "Reduce el alcance de Toque de difuntos en {0}, pero le permite disparar {1} rayos que infligen cada uno un {2} % de su daño original.",
+   "ko": "죽음의 종소리의 사거리가 {0} 감소하지만, 각각 원래 피해의 {2}%를 입히는 광선을 {1}개 발사할 수 있습니다.",
+   "ja": "デスネルの射程が{0}減少するが、それぞれ元のダメージの{2}%を与える光線を{1}本発射できるようになる。",
    "zh-TW": "喪鐘射程降低{0}米，但是可以發射{1}條射線進行攻擊，每條射線造成原來{2}%的傷害。",
-   "es-419": "Reduce el alcance de Death Knell un {0}, pero permite que Death Knell dispare {1} rayos, cada uno de los cuales inflige un {2}% de su daño original",
-   "pl": "Zmniejsza zasięg Knela Śmierci o {0}, ale pozwala na wystrzeliwanie promieni {1}, z których każdy zadaje {2}% ich pierwotnych obrażeń"
+   "es-419": "Reduce el alcance de Redoble Mortal en {0}, pero le permite disparar {1} rayos que infligen cada uno un {2}% de su daño original.",
+   "pl": "Zmniejsza zasięg Dzwonu Śmierci o {0}, ale pozwala na wystrzeliwanie {1} promieni, z których każdy zadaje {2}% pierwotnych obrażeń."
   },
   "ExtraWeaponTechnologyData/description_11020012": {
    "en": "Launches {1} electromagnetic shots at the enemy every {0}s. Each electromagnetic shot deals {2} damage to the Energy Shield, slows all hit units, and disables their Tech for {3}s. Electromagnetic shots have a range of {4}m",
@@ -7611,11 +7611,11 @@
    "ru": "Каждые {0} секунд выпускает ракету-маркер с дальностью действия {1} метра, отмечая воздушные юниты противника в радиусе {2} метра от цели. Дальность действия отмеченных юнитов уменьшается на {4}, и они получают дополнительный урон на {3}% в течение {5} секунд.",
    "fr": "Toutes les {0} secondes, tire un missile marqueur d'une portée de {1} mètres, marquant les unités aériennes ennemies dans un rayon de {2} mètres de la cible. Les unités marquées voient leur portée réduite de {4} et subissent {3} % de dégâts supplémentaires pendant {5} secondes.",
    "de": "Feuert alle {0} Sekunden eine Markierungsrakete mit einer Reichweite von {1} Metern ab und markiert feindliche Lufteinheiten innerhalb eines Radius von {2} Metern um das Ziel. Markierte Einheiten haben eine um {4} reduzierte Reichweite und erleiden {5} Sekunden lang {3}% zusätzlichen Schaden.",
-   "es": "Cada {0} segundos, dispara un misil marcador con un alcance de {1} metros para marcar a las unidades aéreas enemigas en un radio de {2} metros del objetivo. El alcance de las unidades marcadas se reduce un {4}% y reciben un {3}% de daño adicional durante {5} segundos.",
+   "es": "Cada {0} segundos, dispara un misil marcador con un alcance de {1} metros para marcar a las unidades aéreas enemigas en un radio de {2} metros del objetivo. El alcance de las unidades marcadas se reduce en {4} y reciben un {3}% de daño adicional durante {5} segundos.",
    "ko": "{0} 초마다 사정거리 {1} 미터의 마커 미사일을 발사하여 대상 반경 {2} 미터 내에 있는 적 공중 유닛을 표시합니다.징표가 찍힌 유닛의 사거리가 {4} 만큼 감소하고 {5} 초 동안 {3} %의 추가 피해를 받습니다.",
    "ja": "{0} 秒ごとに、射程が {1} メートルのマーカーミサイルを発射し、ターゲットから半径 {2} メートル以内の敵航空ユニットに印を付けます。マークされたユニットの射程は {4} 減少し、{5} 秒間 {3} ％の追加ダメージを受けます。",
    "zh-TW": "每{0}秒發射一枚射程{1}米的標記彈，對目標周圍{2}米範圍內的敵方空軍施加標記。被標記的單位射程減少{4}，並在受到攻擊時額外承受{3}%的傷害，持續{5}秒。",
-   "es-419": "Cada {0} segundos, dispara un misil marcador con un alcance de {1} metros para marcar a las unidades aéreas enemigas en un radio de {2} metros del objetivo. El alcance de las unidades marcadas se reduce un {4}% y reciben un {3}% de daño adicional durante {5} segundos.",
+   "es-419": "Cada {0} segundos, dispara un misil marcador con un alcance de {1} metros para marcar a las unidades aéreas enemigas en un radio de {2} metros del objetivo. El alcance de las unidades marcadas se reduce en {4} y reciben un {3}% de daño adicional durante {5} segundos.",
    "pl": "Co {0} sekund wystrzeliwuje pocisk znacznikowy o zasięgu {1} metrów, zaznaczając wrogie jednostki powietrzne w promieniu {2} metrów od celu. Zasięg zaznaczonych jednostek zmniejsza się o {4} i otrzymują dodatkowe obrażenia {3}% na {5} sekund."
   },
   "ExtraWeaponTechnologyData/description_110211": {
@@ -7715,11 +7715,11 @@
    "ru": "Каждые {0} секунд выпускает ракету-маркер с дальностью действия {1} метра, отмечая воздушные юниты противника в радиусе {2} метра от цели. Дальность действия отмеченных юнитов уменьшается на {4}, и они получают дополнительный урон на {3}% в течение {5} секунд.",
    "fr": "Toutes les {0} secondes, tire un missile marqueur d'une portée de {1} mètres, marquant les unités aériennes ennemies dans un rayon de {2} mètres de la cible. Les unités marquées voient leur portée réduite de {4} et subissent {3} % de dégâts supplémentaires pendant {5} secondes.",
    "de": "Feuert alle {0} Sekunden eine Markierungsrakete mit einer Reichweite von {1} Metern ab und markiert feindliche Lufteinheiten innerhalb eines Radius von {2} Metern um das Ziel. Markierte Einheiten haben eine um {4} reduzierte Reichweite und erleiden {5} Sekunden lang {3}% zusätzlichen Schaden.",
-   "es": "Cada {0} segundos, dispara un misil marcador con un alcance de {1} metros para marcar a las unidades aéreas enemigas en un radio de {2} metros del objetivo. El alcance de las unidades marcadas se reduce un {4}% y reciben un {3}% de daño adicional durante {5} segundos.",
+   "es": "Cada {0} segundos, dispara un misil marcador con un alcance de {1} metros para marcar a las unidades aéreas enemigas en un radio de {2} metros del objetivo. El alcance de las unidades marcadas se reduce en {4} y reciben un {3}% de daño adicional durante {5} segundos.",
    "ko": "{0} 초마다 사정거리 {1} 미터의 마커 미사일을 발사하여 대상 반경 {2} 미터 내에 있는 적 공중 유닛을 표시합니다.징표가 찍힌 유닛의 사거리가 {4} 만큼 감소하고 {5} 초 동안 {3} %의 추가 피해를 받습니다.",
    "ja": "{0} 秒ごとに、射程が {1} メートルのマーカーミサイルを発射し、ターゲットから半径 {2} メートル以内の敵航空ユニットに印を付けます。マークされたユニットの射程は {4} 減少し、{5} 秒間 {3} ％の追加ダメージを受けます。",
    "zh-TW": "每{0}秒發射一枚射程{1}米的標記彈，對目標周圍{2}米範圍內的敵方空軍施加標記。被標記的單位射程減少{4}，並在受到攻擊時額外承受{3}%的傷害，持續{5}秒。",
-   "es-419": "Cada {0} segundos, dispara un misil marcador con un alcance de {1} metros para marcar a las unidades aéreas enemigas en un radio de {2} metros del objetivo. El alcance de las unidades marcadas se reduce un {4}% y reciben un {3}% de daño adicional durante {5} segundos.",
+   "es-419": "Cada {0} segundos, dispara un misil marcador con un alcance de {1} metros para marcar a las unidades aéreas enemigas en un radio de {2} metros del objetivo. El alcance de las unidades marcadas se reduce en {4} y reciben un {3}% de daño adicional durante {5} segundos.",
    "pl": "Co {0} sekund wystrzeliwuje pocisk znacznikowy o zasięgu {1} metrów, zaznaczając wrogie jednostki powietrzne w promieniu {2} metrów od celu. Zasięg zaznaczonych jednostek zmniejsza się o {4} i otrzymują dodatkowe obrażenia {3}% na {5} sekund."
   },
   "ExtraWeaponTechnologyData/description_11025027": {
@@ -8063,7 +8063,7 @@
   "ExtraWeaponTechnologyData/description_110641": {
    "en": "Increases the range of Experimental Hacker by {0}m and allows it to fire {1} Control Beams that each has {2}% of their original control efficiency.",
    "zh-CN": "试验级骇客射程增加{0}米，同时发射{1}个控制光束，每个光束的控制效率是原来的{2}%",
-   "ru": "Увеличивает радиус атаки Экспериментального хакера на {0} м, он может запускать {1} управляющих лучей, а эффективность контроля каждого равна {2} от исходной.",
+   "ru": "Увеличивает радиус атаки Экспериментального хакера на {0} м, он может запускать {1} управляющих лучей, а эффективность контроля каждого равна {2}% от исходной.",
    "fr": "La portée du Hacker expérimental est augmentée de {0} m, et il peut lancer {1} faisceaux de contrôle à la fois. L'efficacité de contrôle de chaque faisceau est de {2} % de celle d'origine.",
    "de": "Erhöht die Reichweite des experimentellen Hackers um {0} m und erlaubt ihm, {1} Kontrollstrahlen abzufeuern, die jeweils büer {2} % ihrer ursprünglichen Kontrolleffizienz verfügen.",
    "es": "Incrementa el alcance del Hacker experimental en {0} metros y le permite disparar {1} rayos de control con un {2}% de la eficacia de control original",
@@ -8323,7 +8323,7 @@
   "ExtraWeaponTechnologyData/description_115014": {
    "en": "Decreases Hacker's range by {0}m but allows Hacker to fire {1} Control Beams that each has {2}% of their original control efficiency.",
    "zh-CN": "骇客射程降低{0}米，但是可以同时发射{1}个控制光束，每个光束的控制效率是原来的{2}%",
-   "ru": "Уменьшает радиус атаки Хакера на {0} м, но он может запускать {1} управляющих лучей, а эффективность контроля каждого равна {2} от исходной.",
+   "ru": "Уменьшает радиус атаки Хакера на {0} м, но он может запускать {1} управляющих лучей, а эффективность контроля каждого равна {2}% от исходной.",
    "fr": "La portée du Hacker est réduite de {0} m, mais il peut lancer {1} faisceaux de contrôle à la fois. L'efficacité de contrôle de chaque faisceau est de {2} % de celle d'origine.",
    "de": "Verringert die Reichweite von Hacker um {0} m, ermöglicht es Hacker aber, {1} Kontrollstrahlen abzufeuern, die jeweils über {2} % ihrer ursprünglichen Kontrolleffizienz verfügen.",
    "es": "Reduce el alcance del Hacker en {0} metros, pero permite al Hacker disparar {1} rayos de control con un {2}% de la eficacia de control original.",
@@ -11027,15 +11027,15 @@
   "MechData/name_4001": {
    "en": "Experimental Death Knell",
    "zh-CN": "试验级丧钟",
-   "ru": "Экспериментальный колено смерти",
-   "fr": "Le glas de la mort expérimental",
-   "de": "Experimentelle Todesglocke",
-   "es": "Death Knell experimental",
-   "ko": "익스페리멘탈 데스 넬",
-   "ja": "エクスペリメンタル・デス・ネル",
+   "ru": "Экспериментальное Предвестие смерти",
+   "fr": "Glas expérimental",
+   "de": "Experimentelle Totenglocke",
+   "es": "Toque de difuntos experimental",
+   "ko": "시험형 죽음의 종소리",
+   "ja": "実験型デスネル",
    "zh-TW": "試驗級喪鐘",
-   "es-419": "Death Knell experimental",
-   "pl": "Eksperymentalny Knell Śmierci"
+   "es-419": "Redoble Mortal experimental",
+   "pl": "Eksperymentalny Dzwon Śmierci"
   },
   "MechData/name_5": {
    "en": "Rhino",
@@ -11883,30 +11883,30 @@
    "pl": "Kieł"
   },
   "MeleeModeTechData/description_5532": {
-   "en": "Equips powerful melee weaponry, but cannot carry spare ammo. The rifle magazine holds {0} rounds. Upon ammo depletion, the Centurion switches to melee mode and charges at the enemy: Movement Speed increases by {5}, HP increase by {1}%,  ATK increases by {2}%, Attack Interval increases by {3} seconds, and attacks deal {4}m Splash Damage.",
+   "en": "Equips powerful melee weaponry, but cannot carry spare ammo. The rifle magazine holds {0} rounds. Upon ammo depletion, the Centurion switches to melee mode and charges at the enemy: Movement Speed increases by {5}, HP increases by {1}%, ATK increases by {2}%, Attack Interval increases by {3} seconds, and attacks deal {4}m Splash Damage.",
    "zh-CN": "装备强大的近战武器，但无法携带备用弹药。步枪弹匣内仅有 {0} 发子弹，子弹耗尽后，百夫长将切换为近战模式冲入敌阵：移动速度增加 {5}，生命值提升 {1}%，攻击力提升 {2}%，攻击间隔增加 {3} 秒，攻击带有 {4} 米溅射。",
-   "ru": "Оснащён мощным оружием ближнего боя, но не может носить запасные боеприпасы. Магазин винтовки вмещает {0} патронов. При истощении боеприпасов центурион переключается в режим ближнего боя и бросается на врага: Скорость передвижения увеличивается на {5}, HP увеличивается на {1}%, ATK увеличивается на {2}%, интервал атаки увеличивается на {3} секунды, а атаки наносят {4}м урона по площади.",
+   "ru": "Оснащён мощным оружием ближнего боя, но не может носить запасные боеприпасы. Магазин винтовки вмещает {0} патронов. При истощении боеприпасов центурион переключается в режим ближнего боя и бросается на врага: Скорость передвижения увеличивается на {5}, ОЗ увеличиваются на {1}%, АТК увеличивается на {2}%, интервал атаки увеличивается на {3} секунды, а атаки наносят {4}м урона по площади.",
    "fr": "Équipe de puissantes armes de mêlée, mais ne peut pas transporter de munitions de rechange. Le chargeur du fusil contient {0} balles. Une fois les munitions épuisées, Centurion passe en mode mêlée et charge l'ennemi : la vitesse de déplacement augmente de {5}, les PV augmentent de {1}%, l'ATQ augmente de {2}%, l'intervalle d'attaque augmente de {3} secondes, et les attaques infligent des dégâts de zone sur {4}m.",
-   "de": "Rüstet mächtige Nahkampfwaffen aus, kann jedoch keine Ersatzmunition tragen. Das Gewehrmagazin fasst {0} Schuss. Bei Munitionserschöpfung wechselt Zenturio in den Nahkampfmodus und stürmt auf den Feind zu: Bewegungsgeschwindigkeit erhöht sich um {5}, LP erhöhen sich um {1}%,  ANG erhöht sich um {2}%, Angriffsintervall erhöht sich um {3} Sekunden, und Angriffe verursachen {4}m Flächenschaden.",
-   "es": "Equipa potentes armas cuerpo a cuerpo, pero no puede llevar munición de repuesto. El cargador del rifle contiene {0} balas. Cuando se agota la munición, centurión cambia al modo cuerpo a cuerpo y carga contra el enemigo: la Velocidad de Movimiento aumenta en {5}, los HP aumentan en {1}%,  el ATQ aumenta en {2}%, el Intervalo de Ataque aumenta en {3} segundos, y los ataques infligen {4}m de Daño en Área.",
-   "ko": "강력한 근접 무기를 장비하지만, 예비 탄약을 휴대할 수 없습니다. 소총 탄창에는 {0}발이 들어 있습니다. 탄약이 소진되면 백부장이(가) 근접 모드로 전환하여 적에게 돌진합니다: 이동 속도가 {5}만큼 증가하고, HP가 {1}% 증가하며, 공격력이 {2}% 증가하고, 공격 간격이 {3}초 증가하며, 공격이 {4}m 범위 피해를 입힙니다.",
+   "de": "Rüstet mächtige Nahkampfwaffen aus, kann jedoch keine Ersatzmunition tragen. Das Gewehrmagazin fasst {0} Schuss. Bei Munitionserschöpfung wechselt Zenturio in den Nahkampfmodus und stürmt auf den Feind zu: Bewegungsgeschwindigkeit erhöht sich um {5}, TP erhöhen sich um {1}%, ANG erhöht sich um {2}%, Angriffsintervall erhöht sich um {3} Sekunden, und Angriffe verursachen {4}m Flächenschaden.",
+   "es": "Equipa potentes armas cuerpo a cuerpo, pero no puede llevar munición de repuesto. El cargador del rifle contiene {0} balas. Cuando se agota la munición, centurión cambia al modo cuerpo a cuerpo y carga contra el enemigo: la Velocidad de Movimiento aumenta en {5}, los PV aumentan en {1}%, el ATQ aumenta en {2}%, el Intervalo de Ataque aumenta en {3} segundos, y los ataques infligen {4}m de Daño en Área.",
+   "ko": "강력한 근접 무기를 장비하지만, 예비 탄약을 휴대할 수 없습니다. 소총 탄창에는 {0}발이 들어 있습니다. 탄약이 소진되면 백부장이 근접 모드로 전환하여 적에게 돌진합니다: 이동 속도가 {5}만큼 증가하고, HP가 {1}% 증가하며, 공격력이 {2}% 증가하고, 공격 간격이 {3}초 증가하며, 공격이 {4}m 범위 피해를 입힙니다.",
    "ja": "強力な近接武器を装備しているが、予備弾薬を携行できない。ライフルの弾倉には{0}発装填されている。弾薬が尽きると、センチュリオンは近接モードに切り替わり、敵に突撃する：移動速度が{5}増加し、HPが{1}%増加、攻撃力が{2}%増加、攻撃間隔が{3}秒増加し、攻撃は{4}mの範囲ダメージを与える。",
    "zh-TW": "裝備強大的近戰武器，但無法攜帶備用彈藥。步槍彈匣內僅有 {0} 發子彈，子彈耗盡後，百夫長將切換為近戰模式衝入敵陣：移動速度增加 {5}，生命值提升 {1}%，攻擊力提升 {2}%，攻擊間隔增加 {3} 秒，攻擊帶有 {4} 米濺射。",
-   "es-419": "Equipa un potente armamento cuerpo a cuerpo, pero no puede llevar munición de reserva. El cargador del rifle contiene {0} balas. Cuando se agota la munición, el Centurión cambia a modo cuerpo a cuerpo y carga contra el enemigo: la Velocidad de movimiento aumenta en {5}, los HP aumentan en {1}%,  el ATK aumenta en {2}%, el Intervalo de ataque aumenta en {3} segundos, y los ataques infligen {4}m de Daño en área.",
-   "pl": "Wyposaża w potężną broń białą, ale nie może nosić zapasowej amunicji. Magazynek karabinu mieści {0} naboi. Po wyczerpaniu amunicji, Centurion przełącza się w tryb walki wręcz i szarżuje na wroga: Szybkość ruchu wzrasta o {5}, HP wzrasta o {1}%,  ATK wzrasta o {2}%, Interwał ataku wzrasta o {3} sek., a ataki zadają {4}m obrażeń obszarowych."
+   "es-419": "Equipa un potente armamento cuerpo a cuerpo, pero no puede llevar munición de reserva. El cargador del rifle contiene {0} balas. Cuando se agota la munición, el Centurión cambia a modo cuerpo a cuerpo y carga contra el enemigo: la Velocidad de movimiento aumenta en {5}, los PV aumentan en {1}%, el ATQ aumenta en {2}%, el Intervalo de ataque aumenta en {3} segundos, y los ataques infligen {4}m de Daño en área.",
+   "pl": "Wyposaża w potężną broń białą, ale nie może nosić zapasowej amunicji. Magazynek karabinu mieści {0} naboi. Po wyczerpaniu amunicji, Centurion przełącza się w tryb walki wręcz i szarżuje na wroga: Szybkość ruchu wzrasta o {5}, PW wzrasta o {1}%, ATK wzrasta o {2}%, Interwał ataku wzrasta o {3} sek., a ataki zadają {4}m obrażeń obszarowych."
   },
   "MeleeModeTechData/description_555032": {
-   "en": "Equips powerful melee weaponry, but cannot carry spare ammo. The rifle magazine holds {0} rounds. Upon ammo depletion, the Centurion switches to melee mode and charges at the enemy: Movement Speed increases by {5}, HP increase by {1}%,  ATK increases by {2}%, Attack Interval increases by {3} seconds, and attacks deal {4}m Splash Damage.",
+   "en": "Equips powerful melee weaponry, but cannot carry spare ammo. The rifle magazine holds {0} rounds. Upon ammo depletion, the Centurion switches to melee mode and charges at the enemy: Movement Speed increases by {5}, HP increases by {1}%, ATK increases by {2}%, Attack Interval increases by {3} seconds, and attacks deal {4}m Splash Damage.",
    "zh-CN": "装备强大的近战武器，但无法携带备用弹药。步枪弹匣内仅有 {0} 发子弹，子弹耗尽后，百夫长将切换为近战模式冲入敌阵：移动速度增加 {5}，生命值提升 {1}%，攻击力提升 {2}%，攻击间隔增加 {3} 秒，攻击带有 {4} 米溅射。",
-   "ru": "Оснащён мощным оружием ближнего боя, но не может носить запасные боеприпасы. Магазин винтовки вмещает {0} патронов. При истощении боеприпасов центурион переключается в режим ближнего боя и бросается на врага: Скорость передвижения увеличивается на {5}, HP увеличивается на {1}%, ATK увеличивается на {2}%, интервал атаки увеличивается на {3} секунды, а атаки наносят {4}м урона по площади.",
+   "ru": "Оснащён мощным оружием ближнего боя, но не может носить запасные боеприпасы. Магазин винтовки вмещает {0} патронов. При истощении боеприпасов центурион переключается в режим ближнего боя и бросается на врага: Скорость передвижения увеличивается на {5}, ОЗ увеличиваются на {1}%, АТК увеличивается на {2}%, интервал атаки увеличивается на {3} секунды, а атаки наносят {4}м урона по площади.",
    "fr": "Équipe de puissantes armes de mêlée, mais ne peut pas transporter de munitions de rechange. Le chargeur du fusil contient {0} balles. Une fois les munitions épuisées, Centurion passe en mode mêlée et charge l'ennemi : la vitesse de déplacement augmente de {5}, les PV augmentent de {1}%, l'ATQ augmente de {2}%, l'intervalle d'attaque augmente de {3} secondes, et les attaques infligent des dégâts de zone sur {4}m.",
-   "de": "Rüstet mächtige Nahkampfwaffen aus, kann jedoch keine Ersatzmunition tragen. Das Gewehrmagazin fasst {0} Schuss. Bei Munitionserschöpfung wechselt Zenturio in den Nahkampfmodus und stürmt auf den Feind zu: Bewegungsgeschwindigkeit erhöht sich um {5}, LP erhöhen sich um {1}%,  ANG erhöht sich um {2}%, Angriffsintervall erhöht sich um {3} Sekunden, und Angriffe verursachen {4}m Flächenschaden.",
-   "es": "Equipa potentes armas cuerpo a cuerpo, pero no puede llevar munición de repuesto. El cargador del rifle contiene {0} balas. Cuando se agota la munición, centurión cambia al modo cuerpo a cuerpo y carga contra el enemigo: la Velocidad de Movimiento aumenta en {5}, los HP aumentan en {1}%,  el ATQ aumenta en {2}%, el Intervalo de Ataque aumenta en {3} segundos, y los ataques infligen {4}m de Daño en Área.",
-   "ko": "강력한 근접 무기를 장비하지만, 예비 탄약을 휴대할 수 없습니다. 소총 탄창에는 {0}발이 들어 있습니다. 탄약이 소진되면 백부장이(가) 근접 모드로 전환하여 적에게 돌진합니다: 이동 속도가 {5}만큼 증가하고, HP가 {1}% 증가하며, 공격력이 {2}% 증가하고, 공격 간격이 {3}초 증가하며, 공격이 {4}m 범위 피해를 입힙니다.",
+   "de": "Rüstet mächtige Nahkampfwaffen aus, kann jedoch keine Ersatzmunition tragen. Das Gewehrmagazin fasst {0} Schuss. Bei Munitionserschöpfung wechselt Zenturio in den Nahkampfmodus und stürmt auf den Feind zu: Bewegungsgeschwindigkeit erhöht sich um {5}, TP erhöhen sich um {1}%, ANG erhöht sich um {2}%, Angriffsintervall erhöht sich um {3} Sekunden, und Angriffe verursachen {4}m Flächenschaden.",
+   "es": "Equipa potentes armas cuerpo a cuerpo, pero no puede llevar munición de repuesto. El cargador del rifle contiene {0} balas. Cuando se agota la munición, centurión cambia al modo cuerpo a cuerpo y carga contra el enemigo: la Velocidad de Movimiento aumenta en {5}, los PV aumentan en {1}%, el ATQ aumenta en {2}%, el Intervalo de Ataque aumenta en {3} segundos, y los ataques infligen {4}m de Daño en Área.",
+   "ko": "강력한 근접 무기를 장비하지만, 예비 탄약을 휴대할 수 없습니다. 소총 탄창에는 {0}발이 들어 있습니다. 탄약이 소진되면 백부장이 근접 모드로 전환하여 적에게 돌진합니다: 이동 속도가 {5}만큼 증가하고, HP가 {1}% 증가하며, 공격력이 {2}% 증가하고, 공격 간격이 {3}초 증가하며, 공격이 {4}m 범위 피해를 입힙니다.",
    "ja": "強力な近接武器を装備しているが、予備弾薬を携行できない。ライフルの弾倉には{0}発装填されている。弾薬が尽きると、センチュリオンは近接モードに切り替わり、敵に突撃する：移動速度が{5}増加し、HPが{1}%増加、攻撃力が{2}%増加、攻撃間隔が{3}秒増加し、攻撃は{4}mの範囲ダメージを与える。",
    "zh-TW": "裝備強大的近戰武器，但無法攜帶備用彈藥。步槍彈匣內僅有 {0} 發子彈，子彈耗盡後，百夫長將切換為近戰模式衝入敵陣：移動速度增加 {5}，生命值提升 {1}%，攻擊力提升 {2}%，攻擊間隔增加 {3} 秒，攻擊帶有 {4} 米濺射。",
-   "es-419": "Equipa un potente armamento cuerpo a cuerpo, pero no puede llevar munición de reserva. El cargador del rifle contiene {0} balas. Cuando se agota la munición, el Centurión cambia a modo cuerpo a cuerpo y carga contra el enemigo: la Velocidad de movimiento aumenta en {5}, los HP aumentan en {1}%,  el ATK aumenta en {2}%, el Intervalo de ataque aumenta en {3} segundos, y los ataques infligen {4}m de Daño en área.",
-   "pl": "Wyposaża w potężną broń białą, ale nie może nosić zapasowej amunicji. Magazynek karabinu mieści {0} naboi. Po wyczerpaniu amunicji, Centurion przełącza się w tryb walki wręcz i szarżuje na wroga: Szybkość ruchu wzrasta o {5}, HP wzrasta o {1}%,  ATK wzrasta o {2}%, Interwał ataku wzrasta o {3} sek., a ataki zadają {4}m obrażeń obszarowych."
+   "es-419": "Equipa un potente armamento cuerpo a cuerpo, pero no puede llevar munición de reserva. El cargador del rifle contiene {0} balas. Cuando se agota la munición, el Centurión cambia a modo cuerpo a cuerpo y carga contra el enemigo: la Velocidad de movimiento aumenta en {5}, los PV aumentan en {1}%, el ATQ aumenta en {2}%, el Intervalo de ataque aumenta en {3} segundos, y los ataques infligen {4}m de Daño en área.",
+   "pl": "Wyposaża w potężną broń białą, ale nie może nosić zapasowej amunicji. Magazynek karabinu mieści {0} naboi. Po wyczerpaniu amunicji, Centurion przełącza się w tryb walki wręcz i szarżuje na wroga: Szybkość ruchu wzrasta o {5}, PW wzrasta o {1}%, ATK wzrasta o {2}%, Interwał ataku wzrasta o {3} sek., a ataki zadają {4}m obrażeń obszarowych."
   },
   "MeleeModeTechData/name_5532": {
    "en": "Melee Mode",
@@ -12621,7 +12621,7 @@
    "ja": "1回の攻撃ごとに{0}発の砲弾を連続して発射し、リロード時間が{1}%減少する。",
    "zh-TW": "每次攻擊連續發射{0}枚炮彈，且上彈時間會減少{1}%",
    "es-419": "Dispara {0} cartuchos de forma sucesiva en cada ataque y reduce el tiempo de recarga en un {1}%.",
-   "pl": "W ramach każdego ataku jednostka strzela {0} pociskami jeden po drugim, a czas przeładowania zostaje skrócony o {1}."
+   "pl": "W ramach każdego ataku jednostka strzela {0} pociskami jeden po drugim, a czas przeładowania zostaje skrócony o {1}%."
   },
   "MultiAttackTechnologyData/description_75202": {
    "en": "Increases splash range by {2}, and each attack fires {0} shells in succession, and shells spread out over a wide area, but increases attack interval by {1}%.",
@@ -12660,7 +12660,7 @@
    "ja": "1回の攻撃ごとに{0}発の砲弾を連続して発射し、リロード時間が{1}%減少する。",
    "zh-TW": "每次攻擊連續發射{0}枚炮彈，且上彈時間會減少{1}%",
    "es-419": "Dispara {0} cartuchos de forma sucesiva en cada ataque y reduce el tiempo de recarga en un {1}%.",
-   "pl": "W ramach każdego ataku jednostka strzela {0} pociskami jeden po drugim, a czas przeładowania zostaje skrócony o {1}."
+   "pl": "W ramach każdego ataku jednostka strzela {0} pociskami jeden po drugim, a czas przeładowania zostaje skrócony o {1}%."
   },
   "MultiAttackTechnologyData/description_771": {
    "en": "Each attack fires {0} shells in succession",
@@ -14957,7 +14957,7 @@
    "fr": "Produit {2} fois {1} Snipers du même rang que vos Snipers expérimentaux toutes les {0} s.",
    "de": "Produziert {2}-mal alle {0} Sek. {1} Scharfschützen mit demselben Rang wie der experimentelle Scharfschütze.",
    "es": "Produce {1} Certero(s) del mismo rango que el Certero experimental cada {0} segundos un total de {2} veces",
-   "ko": "{0}초마다 실험용 마크맨와(과) 같은 등급의 명사수 {1}명을 {2}회 생성합니다",
+   "ko": "{0}초마다 실험용 마크맨과 같은 등급의 명사수 {1}명을 {2}회 생성합니다",
    "ja": "{0}秒ごとに試作型マークスマンと同じランクのマークスマンを{1}機生成する。生成は{2}回実行される。",
    "zh-TW": "每{0}秒生產{1}個與試驗級長弓等級相同的長弓，生產{2}次",
    "es-419": "Fabrica {1} Tirador(es) del mismo rango que el Tirador experimental cada {0} segundos {2} veces.",
@@ -15269,7 +15269,7 @@
    "fr": "Au début du combat, invoque {0} Chiens du même niveau que le Centurion.",
    "de": "Zu Beginn des Kampfes beschwört {0} Jagdhunds derselben Stufe wie Zenturio.",
    "es": "Al comenzar la batalla, invoca {0} Sabuesos del mismo nivel que el centurión.",
-   "ko": "전투 시작 시, 백부장과(와) 같은 레벨의 사냥개 {0}기를 소환합니다.",
+   "ko": "전투 시작 시, 백부장과 같은 레벨의 사냥개 {0}기를 소환합니다.",
    "ja": "戦闘開始時、センチュリオンと同じレベルのハウンドを{0}体召喚する。",
    "zh-TW": "戰鬥開始時，召喚 {0} 台與百夫長同等級的獵犬並肩作戰。",
    "es-419": "Al inicio de la batalla, invoca {0} Sabuesos del mismo nivel que el Centurión.",
@@ -15278,14 +15278,14 @@
   "SupportUnitTechnologyData/description_12400101": {
    "en": "Generates {0} Rank {1} Death Knell replica with no tech at battle start.",
    "zh-CN": "战斗开始时，生成{0}个{1}级无科技的丧钟复制体。",
-   "ru": "Создает копию Death Knell {0} ранга {1} без технических средств в начале боя.",
+   "ru": "В начале боя создает {0} копию Предвестия смерти ранга {1} без технологий.",
    "fr": "Génère {0} réplique de rang {1} Glas sans technologie au début du combat.",
-   "de": "Generiert zu Beginn des Gefechts {0} Rang {1} eine Replik des Todesknells ohne Technologie.",
-   "es": "Genera una réplica de Death Knell de rango {0} de rango {1} sin tecnología al inicio de la batalla.",
-   "ko": "전투 시작 시 기술 없이도 {0} 랭크 {1} 데스 넬 복제본을 생성합니다.",
-   "ja": "戦闘開始時に {0} ランク {1} デスネルのレプリカを技術なしで生成します。",
+   "de": "Erzeugt zu Beginn des Gefechts {0} Replik von Totenglocke mit Rang {1} ohne Technologien.",
+   "es": "Genera {0} réplica de Toque de difuntos de rango {1} sin tecnología al inicio de la batalla.",
+   "ko": "전투 시작 시 기술이 없는 {1}등급 죽음의 종소리 복제본 {0}기를 생성합니다.",
+   "ja": "戦闘開始時に、テックを持たないランク{1}のデスネルのレプリカを{0}体生成する。",
    "zh-TW": "戰鬥開始時，生成{0}個{1}級無科技的喪鐘複製體。",
-   "es-419": "Genera una réplica de Death Knell de rango {0} de rango {1} sin tecnología al inicio de la batalla.",
+   "es-419": "Genera {0} réplica de Redoble Mortal de rango {1} sin tecnología al inicio de la batalla.",
    "pl": "Generuje {0} replikę Dzwon Śmierci rangi {1} bez technologii na początku bitwy."
   },
   "SupportUnitTechnologyData/description_12400102": {
@@ -15412,7 +15412,7 @@
    "fr": "Produit {1} Spectre toutes les {0} secondes",
    "de": "Erzeugt alle {0} Sekunden {1} Geist",
    "es": "Produce {1} Espectro cada {0} segundos",
-   "ko": "{0}초마다 {1} 레이스을(를) 생산합니다",
+   "ko": "{0}초마다 {1} 레이스를 생산합니다",
    "ja": "{0}秒ごとに{1} レイスを生産します",
    "zh-TW": "每{0}秒生產{1}個惡靈",
    "es-419": "Produce {1} Espectro cada {0} segundos",
@@ -15438,7 +15438,7 @@
    "fr": "Au début du combat, invoque {0} Chiens du même niveau que le Centurion.",
    "de": "Zu Beginn des Kampfes beschwört {0} Jagdhunds derselben Stufe wie Zenturio.",
    "es": "Al comenzar la batalla, invoca {0} Sabuesos del mismo nivel que el centurión.",
-   "ko": "전투 시작 시, 백부장과(와) 같은 레벨의 사냥개 {0}기를 소환합니다.",
+   "ko": "전투 시작 시, 백부장과 같은 레벨의 사냥개 {0}기를 소환합니다.",
    "ja": "戦闘開始時、センチュリオンと同じレベルのハウンドを{0}体召喚する。",
    "zh-TW": "戰鬥開始時，召喚 {0} 台與百夫長同等級的獵犬並肩作戰。",
    "es-419": "Al inicio de la batalla, invoca {0} Sabuesos del mismo nivel que el Centurión.",
@@ -15460,14 +15460,14 @@
   "SupportUnitTechnologyData/description_12520301": {
    "en": "Generates {0} Rank {1} Death Knell replica with no tech at battle start.",
    "zh-CN": "战斗开始时，生成{0}个{1}级无科技的丧钟复制体。",
-   "ru": "Создает копию Death Knell {0} ранга {1} без технических средств в начале боя.",
+   "ru": "В начале боя создает {0} копию Предвестия смерти ранга {1} без технологий.",
    "fr": "Génère {0} réplique de rang {1} Glas sans technologie au début du combat.",
-   "de": "Generiert zu Beginn des Gefechts {0} Rang {1} eine Replik des Todesknells ohne Technologie.",
-   "es": "Genera una réplica de Death Knell de rango {0} de rango {1} sin tecnología al inicio de la batalla.",
-   "ko": "전투 시작 시 기술 없이도 {0} 랭크 {1} 데스 넬 복제본을 생성합니다.",
-   "ja": "戦闘開始時に {0} ランク {1} デスネルのレプリカを技術なしで生成します。",
+   "de": "Erzeugt zu Beginn des Gefechts {0} Replik von Totenglocke mit Rang {1} ohne Technologien.",
+   "es": "Genera {0} réplica de Toque de difuntos de rango {1} sin tecnología al inicio de la batalla.",
+   "ko": "전투 시작 시 기술이 없는 {1}등급 죽음의 종소리 복제본 {0}기를 생성합니다.",
+   "ja": "戦闘開始時に、テックを持たないランク{1}のデスネルのレプリカを{0}体生成する。",
    "zh-TW": "戰鬥開始時，生成{0}個{1}級無科技的喪鐘複製體。",
-   "es-419": "Genera una réplica de Death Knell de rango {0} de rango {1} sin tecnología al inicio de la batalla.",
+   "es-419": "Genera {0} réplica de Redoble Mortal de rango {1} sin tecnología al inicio de la batalla.",
    "pl": "Generuje {0} replikę Dzwon Śmierci rangi {1} bez technologii na początku bitwy."
   },
   "SupportUnitTechnologyData/description_12520302": {
@@ -16849,17 +16849,17 @@
    "pl": "PW MARKSMANA zwiększa się o {0}%, prędkość ruchu zwiększa się o {1}, ATK zwiększa się o {2}%, a atak ma obrażenia obszarowe {3} metrów, ale zasięg jest zmniejszony o {4}."
   },
   "TechnologyData/description_10153": {
-   "en": "Increases Experimental Vulcan's HP by {0}, movement speed by {1} and splash range by {2} but decreases range by {3}",
+   "en": "Increases Experimental Vulcan's HP by {0}%, movement speed by {1} and splash range by {2}m but decreases range by {3}",
    "zh-CN": "试验级火神生命值增加{0}%，移动速度增加{1}，溅射范围增加{2}米，但是射程减少{3}。",
-   "ru": "ОЗ, скорость передвижения и дальность разлета осколков Экспериментального вулкана увеличены на {0}, {1} и {2} соответственно, но радиус атаки уменьшен на {3}.",
-   "fr": "Augmente les PV des Vulcains expérimentaux de {0}, leur vitesse de déplacement de {1} et la portée de leurs dégâts projetés de {2}, mais réduit leur portée de {3}.",
-   "de": "Erhöht die TP von Experimenteller Vulkan um {0}, die Bewegungsgeschwindigkeit um {1} und die Streureichweite um {2}, verringert aber die Reichweite um {3}.",
-   "es": "Aumenta los PV del Vulcano experimental en {0}, su velocidad de movimiento en {1} y su área de efecto en {2}, pero también reduce su alcance en {3}",
-   "ko": "실험용 벌컨의 HP가 {0}, 이동 속도가 {1}, 스플래시 범위가 {2} 증가하는 대신 사거리가 {3} 감소합니다",
-   "ja": "HPが{0}増加し、移動速度が{1}上昇して、スプラッシュの範囲が{2}拡大する。ただし射程が{3}m短くなる。",
+   "ru": "ОЗ, скорость передвижения и дальность разлета осколков Экспериментального вулкана увеличены на {0}%, {1} и {2} м соответственно, но радиус атаки уменьшен на {3}.",
+   "fr": "Augmente les PV des Vulcains expérimentaux de {0} %, leur vitesse de déplacement de {1} et la portée de leurs dégâts projetés de {2} m, mais réduit leur portée de {3}.",
+   "de": "Erhöht die TP von Experimenteller Vulkan um {0} %, die Bewegungsgeschwindigkeit um {1} und die Streureichweite um {2} m, verringert aber die Reichweite um {3}.",
+   "es": "Aumenta los PV del Vulcano experimental en un {0} %, su velocidad de movimiento en {1} y su área de efecto en {2} m, pero también reduce su alcance en {3}",
+   "ko": "실험용 벌컨의 HP가 {0}%, 이동 속도가 {1}, 스플래시 범위가 {2}m 증가하는 대신 사거리가 {3} 감소합니다",
+   "ja": "HPが{0}%増加し、移動速度が{1}上昇して、スプラッシュの範囲が{2}m拡大する。ただし射程が{3}m短くなる。",
    "zh-TW": "試驗級火神生命值增加{0}%，移動速度增加{1}，濺射範圍增加{2}米，但是射程減少{3}。",
-   "es-419": "Aumenta los PV del Vulcano experimental en {0}, la velocidad de movimiento en {1} y el área de daño en {2}, pero reduce su alcance en {3}.",
-   "pl": "Zwiększa PW Eksperymentalnego Wulkana o {0}, prędkość ruchu o {1} i zasięg rozprysku o {2}, ale zmniejsza jego zasięg o {3}."
+   "es-419": "Aumenta los PV del Vulcano experimental en un {0}%, la velocidad de movimiento en {1} y el área de daño en {2} m, pero reduce su alcance en {3}.",
+   "pl": "Zwiększa PW Eksperymentalnego Wulkana o {0}%, prędkość ruchu o {1} i zasięg rozprysku o {2} m, ale zmniejsza jego zasięg o {3}."
   },
   "TechnologyData/description_10161": {
    "en": "Decreases Experimental Overlord's movement speed by {0} and increases range by {1} and HP by {2}%",
@@ -17925,7 +17925,7 @@
    "ja": "攻撃間隔が{0}%、射程が{1}m短くなる。",
    "zh-TW": "攻擊間隔減少{0}%，同時射程減少{1}米",
    "es-419": "Reduce el intervalo entre ataques en un {0}% y el alcance en {1} m.",
-   "pl": "Zmniejsza odstęp między atakami o {0}, a zasięg o {1} m."
+   "pl": "Zmniejsza odstęp między atakami o {0}%, a zasięg o {1} m."
   },
   "TechnologyData/description_10317": {
    "en": "Decreases War Factory's attack interval by {0}% and range by {1}m",
@@ -17938,7 +17938,7 @@
    "ja": "ウォーファクトリーの攻撃間隔が{0}%、射程が{1}m短くなる。",
    "zh-TW": "戰爭工廠的攻擊間隔減少{0}%，同時射程減少{1}米",
    "es-419": "Reduce el intervalo entre ataques de Fábrica de Guerra en un {0}% y el alcance en {1} m.",
-   "pl": "Zmniejsza odstęp między atakami Fabryki Wojennej o {0}, a jej zasięg o {1} m."
+   "pl": "Zmniejsza odstęp między atakami Fabryki Wojennej o {0}%, a jej zasięg o {1} m."
   },
   "TechnologyData/description_1032002": {
    "en": "Increases range by {0}, but decreases ATK by {1}%.",
@@ -18003,7 +18003,7 @@
    "ja": "攻撃間隔が{0}%、射程が{1}m短くなる。",
    "zh-TW": "攻擊間隔減少{0}%，同時射程減少{1}米",
    "es-419": "Reduce el intervalo entre ataques en un {0}% y el alcance en {1} m.",
-   "pl": "Zmniejsza odstęp między atakami o {0}, a zasięg o {1} m."
+   "pl": "Zmniejsza odstęp między atakami o {0}%, a zasięg o {1} m."
   },
   "TechnologyData/description_1035017": {
    "en": "Decreases War Factory's attack interval by {0}% and range by {1}m",
@@ -18016,20 +18016,20 @@
    "ja": "ウォーファクトリーの攻撃間隔が{0}%、射程が{1}m短くなる。",
    "zh-TW": "戰爭工廠的攻擊間隔減少{0}%，同時射程減少{1}米",
    "es-419": "Reduce el intervalo entre ataques de Fábrica de Guerra en un {0}% y el alcance en {1} m.",
-   "pl": "Zmniejsza odstęp między atakami Fabryki Wojennej o {0}, a jej zasięg o {1} m."
+   "pl": "Zmniejsza odstęp między atakami Fabryki Wojennej o {0}%, a jej zasięg o {1} m."
   },
   "TechnologyData/description_10351": {
-   "en": "Decreases Experimental Fortress's attack interval by {0}% and range by {1}m",
+   "en": "Decreases Experimental Fortress's attack interval by {0}% and increases range by {1}m",
    "zh-CN": "试验级堡垒的攻击间隔减少{0}%,同时射程增加{1}米",
-   "ru": "Интервал между атаками Экспериментальной крепости уменьшен на {0}%, а радиус атаки — на {1} м.",
-   "fr": "Réduit l'intervalle d'attaques des Forteresses expérimentales de {0} % et leur portée de {1} m.",
-   "de": "Verringert das Angriffsintervall der experimentellen Festung um {0} % und die Reichweite um {1} m.",
-   "es": "Reduce el intervalo de ataque de la Fortaleza experimental en un {0} % y su alcance en {1} metros",
-   "ko": "실험용 포트리스의 공격 간격이 {0}%, 사거리가 {1}미터 감소합니다",
-   "ja": "攻撃間隔が{0}%、射程が{1}m短くなる。",
+   "ru": "Интервал между атаками Экспериментальной крепости уменьшен на {0}%, а радиус атаки увеличен на {1} м.",
+   "fr": "Réduit l'intervalle d'attaques des Forteresses expérimentales de {0} % et augmente leur portée de {1} m.",
+   "de": "Verringert das Angriffsintervall der experimentellen Festung um {0} % und erhöht die Reichweite um {1} m.",
+   "es": "Reduce el intervalo de ataque de la Fortaleza experimental en un {0} % y aumenta su alcance en {1} metros",
+   "ko": "실험용 포트리스의 공격 간격이 {0}% 감소하고 사거리가 {1}미터 증가합니다",
+   "ja": "攻撃間隔が{0}%短くなり、射程が{1}m伸びる。",
    "zh-TW": "試驗級堡壘的攻擊間隔減少{0}%,同時射程增加{1}米",
-   "es-419": "Reduce el intervalo entre ataques de Fortaleza experimental en un {0}% y el alcance en {1} m.",
-   "pl": "Zmniejsza odstęp między atakami Eksperymentalnej Fortecy o {0}, a jej zasięg o {1} m."
+   "es-419": "Reduce el intervalo entre ataques de Fortaleza experimental en un {0}% y aumenta el alcance en {1} m.",
+   "pl": "Zmniejsza odstęp między atakami Eksperymentalnej Fortecy o {0}%, a jej zasięg zwiększa o {1} m."
   },
   "TechnologyData/description_1035202": {
    "en": "Increases range by {0}, but decreases ATK by {1}%.",
@@ -18445,7 +18445,7 @@
    "ja": "攻撃力が{0}%上昇する。",
    "zh-TW": "火神的攻擊力上升{0}%",
    "es-419": "Aumenta en un {0}% el ATQ de los Vulcanos.",
-   "pl": "Zwiększa ATK Wulkana o {0}."
+   "pl": "Zwiększa ATK Wulkana o {0}%."
   },
   "TechnologyData/description_10606": {
    "en": "Increases ATK by {0}%",
@@ -18497,7 +18497,7 @@
    "ja": "攻撃力が{0}%上昇するが、攻撃間隔が{1}%長くなる。",
    "zh-TW": "攻擊力上升{0}%，攻擊間隔增加{1}%",
    "es-419": "Aumenta el ATQ en un {0}%, pero aumenta el intervalo entre ataques en un {1}%.",
-   "pl": "Zwiększa ATK o {0}%, ale też zwiększa odstęp między atakami o {1}."
+   "pl": "Zwiększa ATK o {0}%, ale też zwiększa odstęp między atakami o {1}%."
   },
   "TechnologyData/description_10620": {
    "en": "Increases Fire Badger’s ATK by {0}%",
@@ -18510,7 +18510,7 @@
    "ja": "ファイヤーバジャーの攻撃力が{0}%上昇する",
    "zh-TW": "火獾的攻擊力上升{0}%",
    "es-419": "Aumenta el ATQ de Topo Flamígero en un {0} %.",
-   "pl": "Zwiększa ATK Ognistego Borsuka o {0}."
+   "pl": "Zwiększa ATK Ognistego Borsuka o {0}%."
   },
   "TechnologyData/description_10622": {
    "en": "Increases ATK by {0}%",
@@ -18549,7 +18549,7 @@
    "ja": "攻撃力が{0}%上昇する。",
    "zh-TW": "火神的攻擊力上升{0}%",
    "es-419": "Aumenta en un {0}% el ATQ de los Vulcanos.",
-   "pl": "Zwiększa ATK Wulkana o {0}."
+   "pl": "Zwiększa ATK Wulkana o {0}%."
   },
   "TechnologyData/description_1065006": {
    "en": "Increases ATK by {0}%",
@@ -18601,7 +18601,7 @@
    "ja": "攻撃力が{0}%上昇するが、攻撃間隔が{1}%長くなる。",
    "zh-TW": "攻擊力上升{0}%，攻擊間隔增加{1}%",
    "es-419": "Aumenta el ATQ en un {0}%, pero aumenta el intervalo entre ataques en un {1}%.",
-   "pl": "Zwiększa ATK o {0}%, ale też zwiększa odstęp między atakami o {1}."
+   "pl": "Zwiększa ATK o {0}%, ale też zwiększa odstęp między atakami o {1}%."
   },
   "TechnologyData/description_1065020": {
    "en": "Increases Fire Badger’s ATK by {0}%",
@@ -18614,7 +18614,7 @@
    "ja": "ファイヤーバジャーの攻撃力が{0}%上昇する",
    "zh-TW": "火獾的攻擊力上升{0}%",
    "es-419": "Aumenta el ATQ de Topo Flamígero en un {0} %.",
-   "pl": "Zwiększa ATK Ognistego Borsuka o {0}."
+   "pl": "Zwiększa ATK Ognistego Borsuka o {0}%."
   },
   "TechnologyData/description_1065022": {
    "en": "Increases ATK by {0}%",
@@ -18835,7 +18835,7 @@
    "ja": "攻撃力が{0}%上昇するが、攻撃間隔が{1}%長くなる。",
    "zh-TW": "攻擊力上升{0}%，攻擊間隔增加{1}%",
    "es-419": "Aumenta el ATQ en un {0}%, pero aumenta el intervalo entre ataques en un {1}%.",
-   "pl": "Zwiększa ATK o {0}%, ale też zwiększa odstęp między atakami o {1}."
+   "pl": "Zwiększa ATK o {0}%, ale też zwiększa odstęp między atakami o {1}%."
   },
   "TechnologyData/description_10916": {
    "en": "Increases ATK by {0}% but reduces range by {1}",
@@ -18861,7 +18861,7 @@
    "ja": "攻撃力が{0}%上昇するが、攻撃間隔が{1}%長くなる。",
    "zh-TW": "攻擊力上升{0}%，攻擊間隔增加{1}%",
    "es-419": "Aumenta el ATQ en un {0}%, pero aumenta el intervalo entre ataques en un {1}%.",
-   "pl": "Zwiększa ATK o {0}%, ale też zwiększa odstęp między atakami o {1}."
+   "pl": "Zwiększa ATK o {0}%, ale też zwiększa odstęp między atakami o {1}%."
   },
   "TechnologyData/description_1095012": {
    "en": "Increases ATK by {0}%",
@@ -18887,7 +18887,7 @@
    "ja": "攻撃力が{0}%上昇するが、攻撃間隔が{1}%長くなる。",
    "zh-TW": "攻擊力上升{0}%，攻擊間隔增加{1}%",
    "es-419": "Aumenta el ATQ en un {0}%, pero aumenta el intervalo entre ataques en un {1}%.",
-   "pl": "Zwiększa ATK o {0}%, ale też zwiększa odstęp między atakami o {1}."
+   "pl": "Zwiększa ATK o {0}%, ale też zwiększa odstęp między atakami o {1}%."
   },
   "TechnologyData/description_1095016": {
    "en": "Increases ATK by {0}% but reduces range by {1}",
@@ -18913,7 +18913,7 @@
    "ja": "攻撃力が{0}%上昇するが、攻撃間隔が{1}%長くなる。",
    "zh-TW": "攻擊力上升{0}%，攻擊間隔增加{1}%",
    "es-419": "Aumenta el ATQ en un {0}%, pero aumenta el intervalo entre ataques en un {1}%.",
-   "pl": "Zwiększa ATK o {0}%, ale też zwiększa odstęp między atakami o {1}."
+   "pl": "Zwiększa ATK o {0}%, ale też zwiększa odstęp między atakami o {1}%."
   },
   "TechnologyData/description_10956": {
    "en": "Increases ATK by {0}%, range by {1}, and attack interval by {2}%",

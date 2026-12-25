@@ -475,7 +475,7 @@
  "tech.raiden_chain.effect": "稲妻が他の敵に連鎖する。スウォームに有効だが、効果の大きさは不明。",
  "tech.raiden_chain.weaken.fang.raiden": "連鎖稲妻が多数の{u:fang}に同時に命中",
  "tech.raiden_chain.weaken.wasp.raiden": "連鎖稲妻が多数の{u:wasp}に同時に命中",
- "tech.centurion_melee.effect": "弾倉が空になると、スプラッシュダメージ付きの近接攻撃に切り替わる。地上のスウォームに有効。",
+ "tech.centurion_melee.effect": "弾倉が空になると、スプラッシュダメージ付きの近接攻撃に切り替わる。地上のスウォームに有効。 回復阻害はモード切り替え時の回復にも適用される。",
  "tech.centurion_melee.weaken.crawler.centurion": "スウォームに近接スプラッシュ",
  "tech.centurion_melee.weaken.fang.centurion": "スウォームに近接スプラッシュ"
 }

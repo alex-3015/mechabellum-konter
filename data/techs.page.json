@@ -139,7 +139,7 @@
    "fr": "Augmente l'ATK de {0}% et permet à Ver de sable d'attaquer les cibles aériennes.",
    "de": "Erhöht ANG um {0}% und ermöglicht Sandwurm, Luftziele anzugreifen.",
    "es": "Aumenta el ATK en {0}% y permite a Gusano de arena atacar objetivos aéreos.",
-   "ko": "공격력을 {0}% 증가시키고 샌드웜이(가) 공중 대상을 공격할 수 있게 합니다.",
+   "ko": "공격력을 {0}% 증가시키고 샌드웜이 공중 대상을 공격할 수 있게 합니다.",
    "ja": "攻撃力を{0}%上昇させ、サンドワームが空中のターゲットを攻撃できるようにする。",
    "zh-TW": "攻擊力增加{0}%，使沙蟲可以攻擊空中目標。",
    "es-419": "Aumenta el ATK en {0}% y permite que Gusano de Arena ataque objetivos aéreos.",
@@ -393,17 +393,17 @@
    "pl": "Tryb walki wręcz"
   },
   "descs": {
-   "en": "Equips powerful melee weaponry, but cannot carry spare ammo. The rifle magazine holds {0} rounds. Upon ammo depletion, the Centurion switches to melee mode and charges at the enemy: Movement Speed increases by {5}, HP increase by {1}%,  ATK increases by {2}%, Attack Interval increases by {3} seconds, and attacks deal {4}m Splash Damage.",
+   "en": "Equips powerful melee weaponry, but cannot carry spare ammo. The rifle magazine holds {0} rounds. Upon ammo depletion, the Centurion switches to melee mode and charges at the enemy: Movement Speed increases by {5}, HP increases by {1}%, ATK increases by {2}%, Attack Interval increases by {3} seconds, and attacks deal {4}m Splash Damage.",
    "zh-CN": "装备强大的近战武器，但无法携带备用弹药。步枪弹匣内仅有 {0} 发子弹，子弹耗尽后，百夫长将切换为近战模式冲入敌阵：移动速度增加 {5}，生命值提升 {1}%，攻击力提升 {2}%，攻击间隔增加 {3} 秒，攻击带有 {4} 米溅射。",
-   "ru": "Оснащён мощным оружием ближнего боя, но не может носить запасные боеприпасы. Магазин винтовки вмещает {0} патронов. При истощении боеприпасов центурион переключается в режим ближнего боя и бросается на врага: Скорость передвижения увеличивается на {5}, HP увеличивается на {1}%, ATK увеличивается на {2}%, интервал атаки увеличивается на {3} секунды, а атаки наносят {4}м урона по площади.",
+   "ru": "Оснащён мощным оружием ближнего боя, но не может носить запасные боеприпасы. Магазин винтовки вмещает {0} патронов. При истощении боеприпасов центурион переключается в режим ближнего боя и бросается на врага: Скорость передвижения увеличивается на {5}, ОЗ увеличиваются на {1}%, АТК увеличивается на {2}%, интервал атаки увеличивается на {3} секунды, а атаки наносят {4}м урона по площади.",
    "fr": "Équipe de puissantes armes de mêlée, mais ne peut pas transporter de munitions de rechange. Le chargeur du fusil contient {0} balles. Une fois les munitions épuisées, Centurion passe en mode mêlée et charge l'ennemi : la vitesse de déplacement augmente de {5}, les PV augmentent de {1}%, l'ATQ augmente de {2}%, l'intervalle d'attaque augmente de {3} secondes, et les attaques infligent des dégâts de zone sur {4}m.",
-   "de": "Rüstet mächtige Nahkampfwaffen aus, kann jedoch keine Ersatzmunition tragen. Das Gewehrmagazin fasst {0} Schuss. Bei Munitionserschöpfung wechselt Zenturio in den Nahkampfmodus und stürmt auf den Feind zu: Bewegungsgeschwindigkeit erhöht sich um {5}, LP erhöhen sich um {1}%,  ANG erhöht sich um {2}%, Angriffsintervall erhöht sich um {3} Sekunden, und Angriffe verursachen {4}m Flächenschaden.",
-   "es": "Equipa potentes armas cuerpo a cuerpo, pero no puede llevar munición de repuesto. El cargador del rifle contiene {0} balas. Cuando se agota la munición, centurión cambia al modo cuerpo a cuerpo y carga contra el enemigo: la Velocidad de Movimiento aumenta en {5}, los HP aumentan en {1}%,  el ATQ aumenta en {2}%, el Intervalo de Ataque aumenta en {3} segundos, y los ataques infligen {4}m de Daño en Área.",
-   "ko": "강력한 근접 무기를 장비하지만, 예비 탄약을 휴대할 수 없습니다. 소총 탄창에는 {0}발이 들어 있습니다. 탄약이 소진되면 백부장이(가) 근접 모드로 전환하여 적에게 돌진합니다: 이동 속도가 {5}만큼 증가하고, HP가 {1}% 증가하며, 공격력이 {2}% 증가하고, 공격 간격이 {3}초 증가하며, 공격이 {4}m 범위 피해를 입힙니다.",
+   "de": "Rüstet mächtige Nahkampfwaffen aus, kann jedoch keine Ersatzmunition tragen. Das Gewehrmagazin fasst {0} Schuss. Bei Munitionserschöpfung wechselt Zenturio in den Nahkampfmodus und stürmt auf den Feind zu: Bewegungsgeschwindigkeit erhöht sich um {5}, TP erhöhen sich um {1}%, ANG erhöht sich um {2}%, Angriffsintervall erhöht sich um {3} Sekunden, und Angriffe verursachen {4}m Flächenschaden.",
+   "es": "Equipa potentes armas cuerpo a cuerpo, pero no puede llevar munición de repuesto. El cargador del rifle contiene {0} balas. Cuando se agota la munición, centurión cambia al modo cuerpo a cuerpo y carga contra el enemigo: la Velocidad de Movimiento aumenta en {5}, los PV aumentan en {1}%, el ATQ aumenta en {2}%, el Intervalo de Ataque aumenta en {3} segundos, y los ataques infligen {4}m de Daño en Área.",
+   "ko": "강력한 근접 무기를 장비하지만, 예비 탄약을 휴대할 수 없습니다. 소총 탄창에는 {0}발이 들어 있습니다. 탄약이 소진되면 백부장이 근접 모드로 전환하여 적에게 돌진합니다: 이동 속도가 {5}만큼 증가하고, HP가 {1}% 증가하며, 공격력이 {2}% 증가하고, 공격 간격이 {3}초 증가하며, 공격이 {4}m 범위 피해를 입힙니다.",
    "ja": "強力な近接武器を装備しているが、予備弾薬を携行できない。ライフルの弾倉には{0}発装填されている。弾薬が尽きると、センチュリオンは近接モードに切り替わり、敵に突撃する：移動速度が{5}増加し、HPが{1}%増加、攻撃力が{2}%増加、攻撃間隔が{3}秒増加し、攻撃は{4}mの範囲ダメージを与える。",
    "zh-TW": "裝備強大的近戰武器，但無法攜帶備用彈藥。步槍彈匣內僅有 {0} 發子彈，子彈耗盡後，百夫長將切換為近戰模式衝入敵陣：移動速度增加 {5}，生命值提升 {1}%，攻擊力提升 {2}%，攻擊間隔增加 {3} 秒，攻擊帶有 {4} 米濺射。",
-   "es-419": "Equipa un potente armamento cuerpo a cuerpo, pero no puede llevar munición de reserva. El cargador del rifle contiene {0} balas. Cuando se agota la munición, el Centurión cambia a modo cuerpo a cuerpo y carga contra el enemigo: la Velocidad de movimiento aumenta en {5}, los HP aumentan en {1}%,  el ATK aumenta en {2}%, el Intervalo de ataque aumenta en {3} segundos, y los ataques infligen {4}m de Daño en área.",
-   "pl": "Wyposaża w potężną broń białą, ale nie może nosić zapasowej amunicji. Magazynek karabinu mieści {0} naboi. Po wyczerpaniu amunicji, Centurion przełącza się w tryb walki wręcz i szarżuje na wroga: Szybkość ruchu wzrasta o {5}, HP wzrasta o {1}%,  ATK wzrasta o {2}%, Interwał ataku wzrasta o {3} sek., a ataki zadają {4}m obrażeń obszarowych."
+   "es-419": "Equipa un potente armamento cuerpo a cuerpo, pero no puede llevar munición de reserva. El cargador del rifle contiene {0} balas. Cuando se agota la munición, el Centurión cambia a modo cuerpo a cuerpo y carga contra el enemigo: la Velocidad de movimiento aumenta en {5}, los PV aumentan en {1}%, el ATQ aumenta en {2}%, el Intervalo de ataque aumenta en {3} segundos, y los ataques infligen {4}m de Daño en área.",
+   "pl": "Wyposaża w potężną broń białą, ale nie może nosić zapasowej amunicji. Magazynek karabinu mieści {0} naboi. Po wyczerpaniu amunicji, Centurion przełącza się w tryb walki wręcz i szarżuje na wroga: Szybkość ruchu wzrasta o {5}, PW wzrasta o {1}%, ATK wzrasta o {2}%, Interwał ataku wzrasta o {3} sek., a ataki zadają {4}m obrażeń obszarowych."
   },
   "level": "tendenz",
   "gameId": "5532",

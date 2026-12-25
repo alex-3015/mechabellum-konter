@@ -475,7 +475,7 @@
  "tech.raiden_chain.effect": "闪电会跳跃到更多敌人身上。有助于对付集群，但强度未知。",
  "tech.raiden_chain.weaken.fang.raiden": "连锁闪电一次命中多个{u:fang}",
  "tech.raiden_chain.weaken.wasp.raiden": "连锁闪电一次命中多个{u:wasp}",
- "tech.centurion_melee.effect": "弹匣打空后切换为带溅射的近战模式。有助于对付地面集群。",
+ "tech.centurion_melee.effect": "弹匣打空后切换为带溅射的近战模式。有助于对付地面集群。 治疗抑制效果也会降低模式切换时的生命恢复。",
  "tech.centurion_melee.weaken.crawler.centurion": "近战溅射克集群",
  "tech.centurion_melee.weaken.fang.centurion": "近战溅射克集群"
 }

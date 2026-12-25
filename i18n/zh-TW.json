@@ -475,7 +475,7 @@
  "tech.raiden_chain.effect": "閃電會跳躍至其他敵人。有助於對付集群，但強度不明。",
  "tech.raiden_chain.weaken.fang.raiden": "連鎖閃電一次命中大量{u:fang}",
  "tech.raiden_chain.weaken.wasp.raiden": "連鎖閃電一次命中大量{u:wasp}",
- "tech.centurion_melee.effect": "彈匣打空後切換為近戰，攻擊帶有濺射傷害。有助於對付地面集群。",
+ "tech.centurion_melee.effect": "彈匣打空後切換為近戰，攻擊帶有濺射傷害。有助於對付地面集群。 治療抑制效果也會降低模式切換時的生命恢復。",
  "tech.centurion_melee.weaken.crawler.centurion": "近戰濺射克制集群",
  "tech.centurion_melee.weaken.fang.centurion": "近戰濺射克制集群"
 }

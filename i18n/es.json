@@ -475,7 +475,7 @@
  "tech.raiden_chain.effect": "Los relámpagos saltan a otros enemigos. Ayuda contra enjambres, pero se desconoce cuánto.",
  "tech.raiden_chain.weaken.fang.raiden": "el relámpago en cadena alcanza a todo un escuadrón de {u:fang}",
  "tech.raiden_chain.weaken.wasp.raiden": "el relámpago en cadena alcanza a todo un escuadrón de {u:wasp}",
- "tech.centurion_melee.effect": "Al vaciar el cargador, pasa al cuerpo a cuerpo con daño en área. Ayuda contra enjambres terrestres.",
+ "tech.centurion_melee.effect": "Al vaciar el cargador, pasa al cuerpo a cuerpo con daño en área. Ayuda contra enjambres terrestres. La reducción de curación también afecta a la curación al cambiar de modo.",
  "tech.centurion_melee.weaken.crawler.centurion": "área cuerpo a cuerpo contra enjambres",
  "tech.centurion_melee.weaken.fang.centurion": "área cuerpo a cuerpo contra enjambres"
 }

@@ -1,10 +1,10 @@
 # Mechabellum Counters – Unit Counter Chart with Techs
 
-> Mechabellum counter chart: which unit counters which, with reasons and tech toggles. All 34 units, up to date for patch 2.2.
+> Mechabellum counter chart: which unit counters which, with reasons and tech toggles. All 34 units, up to date for patch 2.2.1.
 
 - Website: https://mechabellum.byalexity.com/
 - Languages: English (https://mechabellum.byalexity.com/?lang=en), Deutsch (https://mechabellum.byalexity.com/?lang=de), Français (https://mechabellum.byalexity.com/?lang=fr), Español (castellano) (https://mechabellum.byalexity.com/?lang=es), Español (latinoamericano) (https://mechabellum.byalexity.com/?lang=es-419), Polski (https://mechabellum.byalexity.com/?lang=pl), Русский (https://mechabellum.byalexity.com/?lang=ru), 日本語 (https://mechabellum.byalexity.com/?lang=ja), 한국어 (https://mechabellum.byalexity.com/?lang=ko), 简体中文 (https://mechabellum.byalexity.com/?lang=zh-CN), 繁體中文 (https://mechabellum.byalexity.com/?lang=zh-TW)
-- Patch: 2.2 (2026-12-17), 34 units
+- Patch: 2.2.1 (2026-12-25), 34 units
 - Made by byAlexity: https://www.byalexity.com/
 - Unofficial fan project. Mechabellum and all game content belong to Game River.
 
