@@ -36,6 +36,8 @@
  "ui.sidebar.show.title": "Detail-Panel rechts anzeigen",
  "ui.sidebar.hide": "Ausblenden",
  "ui.sidebar.hide.title": "Detail-Panel ausblenden, das Raster nutzt die volle Breite",
+ "ui.discord.label": "Discord",
+ "ui.discord.title": "Discord beitreten (öffnet einen neuen Tab)",
  "ui.kofi.label": "Auf Ko-fi unterstützen",
  "ui.kofi.title": "Öffnet ko-fi.com/byalexity in einem neuen Tab",
  "ui.madeBy": "Ein Projekt von",

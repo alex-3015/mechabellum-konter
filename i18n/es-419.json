@@ -36,6 +36,8 @@
  "ui.sidebar.show.title": "Mostrar el panel de detalles a la derecha",
  "ui.sidebar.hide": "Ocultar",
  "ui.sidebar.hide.title": "Ocultar el panel de detalles; la cuadrícula ocupa todo el ancho",
+ "ui.discord.label": "Discord",
+ "ui.discord.title": "Unirse a Discord (nueva pestaña)",
  "ui.kofi.label": "Apoyar en Ko-fi",
  "ui.kofi.title": "Abre ko-fi.com/byalexity en una pestaña nueva",
  "ui.madeBy": "Un proyecto de",

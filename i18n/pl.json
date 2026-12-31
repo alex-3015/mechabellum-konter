@@ -36,6 +36,8 @@
  "ui.sidebar.show.title": "Pokaż panel szczegółów po prawej",
  "ui.sidebar.hide": "Ukryj",
  "ui.sidebar.hide.title": "Ukryj panel szczegółów – siatka zajmie całą szerokość",
+ "ui.discord.label": "Discord",
+ "ui.discord.title": "Dołącz do Discorda (otwiera nową kartę)",
  "ui.kofi.label": "Wesprzyj na Ko-fi",
  "ui.kofi.title": "Otwiera ko-fi.com/byalexity w nowej karcie",
  "ui.madeBy": "Projekt od",

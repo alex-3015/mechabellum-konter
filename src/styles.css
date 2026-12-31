@@ -318,14 +318,14 @@ footer p { margin: 4px 0; }
 .madeby .wordmark { display: block; line-height: 0; }
 .madeby svg { display: block; width: auto; height: 26px; overflow: visible; }
 
-/* Ko-fi: oben rechts in der Kopfzeile, dezent, aber immer sichtbar */
-.kofi {
+/* Externe Links: oben rechts in der Kopfzeile, dezent, aber immer sichtbar */
+.header-link {
   display: inline-flex; align-items: center; gap: 7px; height: 36px; padding: 0 12px; white-space: nowrap; text-decoration: none;
   background: var(--surface); border: 1px solid var(--line); border-radius: 6px; color: var(--fg);
   font: 600 13px var(--font-ui); letter-spacing: .03em;
 }
-.kofi svg { width: 16px; height: 16px; fill: currentcolor; color: var(--accent); }
-.kofi:hover { border-color: var(--accent); }
+.header-link svg { width: 16px; height: 16px; fill: currentcolor; color: var(--accent); }
+.header-link:hover { border-color: var(--accent); }
 kbd { font: 600 11px var(--font-ui); padding: 1px 5px; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 3px; color: var(--fg); }
 
 [hidden] { display: none !important; }
@@ -435,8 +435,8 @@ kbd { font: 600 11px var(--font-ui); padding: 1px 5px; border: 1px solid var(--l
 
 /* Abgeschrägte Ecken im Stil der Spieloberfläche; Browser ohne corner-shape behalten abgerundete Ecken */
 @supports (corner-shape: bevel) {
-  .tile, .panel, .pic, .tech-opt, .menu-panel, .search input, .toggle, .menu-btn, .lang, .tchip, .chip, .tip, .note, .go, .hint, .sw, .kofi, .langsel { corner-shape: bevel; }
-  .kofi { border-radius: 8px; }
+  .tile, .panel, .pic, .tech-opt, .menu-panel, .search input, .toggle, .menu-btn, .lang, .tchip, .chip, .tip, .note, .go, .hint, .sw, .header-link, .langsel { corner-shape: bevel; }
+  .header-link { border-radius: 8px; }
   .tile { border-radius: 10px; }
   .panel { border-radius: 16px; }
   .pic { border-radius: 8px; }
@@ -453,7 +453,7 @@ kbd { font: 600 11px var(--font-ui); padding: 1px 5px; border: 1px solid var(--l
    zugeschnitten. Gerade und schräge Kanten sind so reine Geometrie und gleich stark, auch bei „Groß“.
    --r = Abschrägung außen, --ri = innen (r − bw · (2 − √2)). */
 @supports not (corner-shape: bevel) {
-  .tile, .panel, .menu-panel, .tech-opt, .toggle, .menu-btn, .lang, .kofi {
+  .tile, .panel, .menu-panel, .tech-opt, .toggle, .menu-btn, .lang, .header-link {
     --r: 8px; --bw: 1px; --bc: var(--line); --fill: var(--surface);
     --ri: calc(var(--r) - var(--bw) * .5858);
 
@@ -462,9 +462,9 @@ kbd { font: 600 11px var(--font-ui); padding: 1px 5px; border: 1px solid var(--l
     background: var(--bc) !important;
     clip-path: polygon(var(--r) 0, calc(100% - var(--r)) 0, 100% var(--r), 100% calc(100% - var(--r)), calc(100% - var(--r)) 100%, var(--r) 100%, 0 calc(100% - var(--r)), 0 var(--r));
   }
-  .tile, .tech-opt, .toggle, .menu-btn, .lang, .kofi { position: relative; }
+  .tile, .tech-opt, .toggle, .menu-btn, .lang, .header-link { position: relative; }
 
-  .tile::before, .panel::before, .menu-panel::before, .tech-opt::before, .toggle::before, .menu-btn::before, .lang::before, .kofi::before {
+  .tile::before, .panel::before, .menu-panel::before, .tech-opt::before, .toggle::before, .menu-btn::before, .lang::before, .header-link::before {
     content: ""; position: absolute; z-index: -1; pointer-events: none;
     inset: calc(var(--bw) - 1px);
     background: var(--fill);
@@ -478,7 +478,7 @@ kbd { font: 600 11px var(--font-ui); padding: 1px 5px; border: 1px solid var(--l
   .tile[data-rel="bad"] { --bc: var(--bad); --fill: linear-gradient(var(--bad-bg), var(--bad-bg)), var(--bg); }
   .tile[data-rel="sel"] { --bc: var(--accent); --bw: 2px; --fill: linear-gradient(var(--accent-bg), var(--accent-bg)), var(--bg); }
   .tech-opt[aria-pressed="true"] { --bc: var(--accent); --fill: linear-gradient(var(--accent-bg), var(--accent-bg)), var(--surface); }
-  .toggle[aria-pressed="true"], .menu[open] > .menu-btn, .kofi:hover { --bc: var(--accent); }
+  .toggle[aria-pressed="true"], .menu[open] > .menu-btn, .header-link:hover { --bc: var(--accent); }
 
   /* Einheitenbilder: Ring (--ring, --rw) als zugeschnittene Fläche, das Bild darin kleiner zugeschnitten */
   .pic {

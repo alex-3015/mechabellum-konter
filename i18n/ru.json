@@ -36,6 +36,8 @@
  "ui.sidebar.show.title": "Показать панель подробностей справа",
  "ui.sidebar.hide": "Скрыть",
  "ui.sidebar.hide.title": "Скрыть панель подробностей, сетка займёт всю ширину",
+ "ui.discord.label": "Discord",
+ "ui.discord.title": "Присоединиться к Discord (в новой вкладке)",
  "ui.kofi.label": "Поддержать на Ko-fi",
  "ui.kofi.title": "Открывает ko-fi.com/byalexity в новой вкладке",
  "ui.madeBy": "Проект от",

@@ -36,6 +36,8 @@
  "ui.sidebar.show.title": "Show the detail panel on the right",
  "ui.sidebar.hide": "Hide",
  "ui.sidebar.hide.title": "Hide the detail panel; the grid uses the full width",
+ "ui.discord.label": "Discord",
+ "ui.discord.title": "Join Discord (opens in a new tab)",
  "ui.kofi.label": "Support on Ko-fi",
  "ui.kofi.title": "Opens ko-fi.com/byalexity in a new tab",
  "ui.madeBy": "A project by",

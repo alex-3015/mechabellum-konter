@@ -36,6 +36,8 @@
  "ui.sidebar.show.title": "右側に詳細パネルを表示",
  "ui.sidebar.hide": "非表示",
  "ui.sidebar.hide.title": "詳細パネルを隠し、グリッドを全幅で表示",
+ "ui.discord.label": "Discord",
+ "ui.discord.title": "Discord に参加（新しいタブで開く）",
  "ui.kofi.label": "Ko-fiで支援",
  "ui.kofi.title": "ko-fi.com/byalexity を新しいタブで開く",
  "ui.madeBy": "制作",

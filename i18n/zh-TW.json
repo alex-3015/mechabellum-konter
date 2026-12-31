@@ -36,6 +36,8 @@
  "ui.sidebar.show.title": "在右側顯示詳細資訊面板",
  "ui.sidebar.hide": "隱藏",
  "ui.sidebar.hide.title": "隱藏詳細資訊面板，讓單位網格使用全部寬度",
+ "ui.discord.label": "Discord",
+ "ui.discord.title": "加入 Discord（在新分頁開啟）",
  "ui.kofi.label": "到 Ko-fi 贊助",
  "ui.kofi.title": "在新分頁開啟 ko-fi.com/byalexity",
  "ui.madeBy": "出品",

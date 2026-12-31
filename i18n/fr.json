@@ -36,6 +36,8 @@
  "ui.sidebar.show.title": "Afficher le panneau de détails à droite",
  "ui.sidebar.hide": "Masquer",
  "ui.sidebar.hide.title": "Masquer le panneau de détails, la grille prend toute la largeur",
+ "ui.discord.label": "Discord",
+ "ui.discord.title": "Rejoindre Discord (nouvel onglet)",
  "ui.kofi.label": "Soutenir sur Ko-fi",
  "ui.kofi.title": "Ouvre ko-fi.com/byalexity dans un nouvel onglet",
  "ui.madeBy": "Un projet de",
